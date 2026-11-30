@@ -1,17 +1,15 @@
 import type { NextConfig } from "next";
 
+const isGitHubActions = process.env.GITHUB_ACTIONS === "true";
+const repoName = "emmanuel-esomojumi-portfolio";
+
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
+  output: "export",
+  images: {
+    unoptimized: true,
   },
+  basePath: isGitHubActions ? `/${repoName}` : "",
+  assetPrefix: isGitHubActions ? `/${repoName}/` : undefined,
 };
 
 export default nextConfig;
