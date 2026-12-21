@@ -77,13 +77,16 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     id: "backend",
     title: "Backend & APIs",
-    description: "Server-side systems, application logic, and API integrations.",
+    description:
+      "Server-side systems, application logic, and API integrations, including C#/.NET coursework at BYU-Idaho.",
     skills: [
       { name: "Node.js" },
       { name: "Express.js" },
       { name: "Python" },
       { name: "Django" },
       { name: "Flask" },
+      { name: "C# (BYU coursework)" },
+      { name: ".NET (BYU coursework)" },
       { name: "REST APIs" },
     ],
   },
