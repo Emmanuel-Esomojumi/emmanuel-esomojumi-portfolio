@@ -6,21 +6,10 @@ export function Skills() {
     <section id="skills" className="py-16 sm:py-24 border-b border-slate-800/70">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          index="02 / Skills"
-          title="Technical Skills"
-          subtitle="A honest view of my current capabilities — distinguishing practical experience from technologies I am actively learning."
+          index="02 / Tech Stack"
+          title="The Stack Behind the Solutions I Build"
+          subtitle="I pair AI-assisted development with strong software fundamentals to move ideas into working solutions across web, mobile, backend, data, and cloud."
         />
-
-        <div className="mb-5 flex items-center gap-6 text-xs text-slate-400">
-          <span className="flex items-center gap-2">
-            <span className="inline-block h-2 w-2 rounded-full bg-sky-400" />
-            Practical experience
-          </span>
-          <span className="flex items-center gap-2">
-            <span className="inline-block h-2 w-2 rounded-full bg-slate-600 ring-1 ring-sky-400/40" />
-            Actively learning
-          </span>
-        </div>
 
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {SKILL_CATEGORIES.map((category) => (
@@ -34,18 +23,8 @@ export function Skills() {
                 {category.skills.map((skill) => (
                   <span
                     key={skill.name}
-                    title={skill.level === "Learning" ? "Actively learning" : "Practical experience"}
-                    className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-xs font-medium transition-colors ${
-                      skill.level === "Practical"
-                        ? "bg-sky-400/10 text-sky-300 border border-sky-400/20"
-                        : "bg-slate-800/80 text-slate-400 border border-slate-700/60"
-                    }`}
+                    className="inline-flex items-center rounded-md border border-sky-400/20 bg-sky-400/10 px-2.5 py-1 text-xs font-medium text-sky-300 transition-colors"
                   >
-                    <span
-                      className={`h-1.5 w-1.5 rounded-full ${
-                        skill.level === "Practical" ? "bg-sky-400" : "bg-slate-500"
-                      }`}
-                    />
                     {skill.name}
                   </span>
                 ))}

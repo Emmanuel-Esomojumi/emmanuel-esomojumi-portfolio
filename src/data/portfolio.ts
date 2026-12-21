@@ -1,8 +1,5 @@
-export type SkillLevel = "Practical" | "Learning";
-
 export interface SkillItem {
   name: string;
-  level: SkillLevel;
 }
 
 export interface SkillCategory {
@@ -55,57 +52,86 @@ export const PROFILE = {
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
     id: "frontend",
-    title: "Frontend Development",
-    description: "Building responsive, accessible interfaces for the modern web.",
+    title: "Frontend & Web",
+    description: "Responsive interfaces, modern frameworks, and accessible web experiences.",
     skills: [
-      { name: "HTML5", level: "Practical" },
-      { name: "CSS3", level: "Practical" },
-      { name: "JavaScript", level: "Practical" },
-      { name: "Responsive Web Design", level: "Practical" },
-      { name: "DOM Manipulation", level: "Practical" },
+      { name: "HTML5" },
+      { name: "CSS3" },
+      { name: "JavaScript" },
+      { name: "TypeScript" },
+      { name: "React" },
+      { name: "Next.js" },
+      { name: "Tailwind CSS" },
+      { name: "Responsive Web Design" },
     ],
   },
   {
     id: "mobile",
-    title: "Mobile Development",
-    description: "Cross-platform mobile application development.",
+    title: "Mobile & Cross-Platform",
+    description: "Mobile application development and cross-platform user experiences.",
     skills: [
-      { name: "Flutter", level: "Practical" },
-      { name: "Dart", level: "Practical" },
+      { name: "Flutter" },
+      { name: "Dart" },
     ],
   },
   {
     id: "backend",
-    title: "Backend Development",
-    description: "Server-side programming and API fundamentals.",
+    title: "Backend & APIs",
+    description: "Server-side systems, application logic, and API integrations.",
     skills: [
-      { name: "Python", level: "Practical" },
-      { name: "Flask", level: "Learning" },
-      { name: "REST API fundamentals", level: "Learning" },
+      { name: "Node.js" },
+      { name: "Express.js" },
+      { name: "Python" },
+      { name: "Django" },
+      { name: "Flask" },
+      { name: "REST APIs" },
     ],
   },
   {
     id: "databases",
-    title: "Databases",
-    description: "Relational data modeling and structured querying.",
+    title: "Data & Databases",
+    description: "Relational data, structured queries, and application storage.",
     skills: [
-      { name: "SQL", level: "Practical" },
-      { name: "SQLite", level: "Practical" },
-      { name: "MySQL", level: "Learning" },
-      { name: "PostgreSQL", level: "Learning" },
+      { name: "SQL" },
+      { name: "PostgreSQL" },
+      { name: "MySQL" },
+      { name: "SQLite" },
+    ],
+  },
+  {
+    id: "cloud",
+    title: "Cloud & Platforms",
+    description: "Cloud infrastructure, deployment, edge, and backend-as-a-service platforms.",
+    skills: [
+      { name: "AWS" },
+      { name: "Microsoft Azure" },
+      { name: "Supabase" },
+      { name: "Cloudflare" },
+      { name: "GitHub Pages" },
+    ],
+  },
+  {
+    id: "ai-automation",
+    title: "AI & Automation",
+    description: "AI-assisted development, intelligent workflows, and practical automation.",
+    skills: [
+      { name: "Prompt Engineering" },
+      { name: "AI-Assisted Development" },
+      { name: "Agentic AI Workflows" },
+      { name: "Workflow Automation" },
     ],
   },
   {
     id: "tools",
-    title: "Tools & Platforms",
-    description: "Version control, editors, and database administration.",
+    title: "Developer Tools",
+    description: "Version control, development environments, and database tooling.",
     skills: [
-      { name: "Git", level: "Practical" },
-      { name: "GitHub", level: "Practical" },
-      { name: "VS Code", level: "Practical" },
-      { name: "Antigravity", level: "Practical" },
-      { name: "pgAdmin", level: "Learning" },
-      { name: "MySQL Workbench", level: "Learning" },
+      { name: "Git" },
+      { name: "GitHub" },
+      { name: "VS Code" },
+      { name: "Antigravity" },
+      { name: "pgAdmin" },
+      { name: "MySQL Workbench" },
     ],
   },
 ];
@@ -123,11 +149,11 @@ export const PROJECTS: ProjectItem[] = [
   },
   {
     id: "eko-chamber",
-    title: "Eko Chamber – Lagos Island",
+    title: "Eko Chamber Demo – Lagos Business Directory",
     category: "Web Development",
     description:
-      "A responsive coursework frontend for presenting a Lagos Island business directory and community information using local sample data.",
-    technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Web Design"],
+      "A responsive chamber website concept with sample business profiles, Lagos discovery cards, membership dialogs, and a one-time browser form preview. Listings and event concepts are illustrative; no real applications are submitted.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "JSON", "Open-Meteo", "sessionStorage"],
     liveUrl: "https://emmanuel-esomojumi.github.io/wdd231/chamber/",
     repoUrl: "https://github.com/Emmanuel-Esomojumi/wdd231",
     context: "BYU-Idaho Coursework",
@@ -144,13 +170,14 @@ export const PROJECTS: ProjectItem[] = [
     context: "BYU-Idaho Coursework",
   },
   {
-    id: "wdd131",
-    title: "WDD131 Web Project",
+    id: "makershelf",
+    title: "MakerShelf – Robotics & Tech Catalogue",
     category: "Web Development",
     description:
-      "Dynamic web fundamentals project developed as part of BYU-Idaho coursework, demonstrating semantic markup, responsive layouts, and interactive JavaScript.",
-    technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Web Design"],
-    liveUrl: "https://emmanuel-esomojumi.github.io/wdd131",
+      "A responsive sample catalogue with product search, category filters, browser-saved favorites, and a one-time review preview. Product data is illustrative; there is no real store, checkout, or API key.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "JSON", "localStorage", "sessionStorage"],
+    liveUrl: "https://emmanuel-esomojumi.github.io/wdd131/project/",
+    repoUrl: "https://github.com/Emmanuel-Esomojumi/wdd131",
     context: "BYU-Idaho Coursework",
   },
   {
