@@ -160,7 +160,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "A mobile calculator application developed with Flutter and Dart, featuring clean state handling and responsive mobile UI.",
     technologies: ["Flutter", "Dart"],
-    context: "NIIT (Fortesoft) Internship",
+    context: "NIIT (Fortesoft) Project",
   },
   {
     id: "notifier",
@@ -169,7 +169,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "A Flutter mobile application project designed around timely user reminders and straightforward mobile interaction.",
     technologies: ["Flutter", "Dart"],
-    context: "NIIT (Fortesoft) Internship",
+    context: "NIIT (Fortesoft) Project",
   },
   {
     id: "location-finder",
@@ -178,7 +178,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "A Flutter mobile application project built to explore location-focused mobile interfaces and device-friendly navigation.",
     technologies: ["Flutter", "Dart"],
-    context: "NIIT (Fortesoft) Internship",
+    context: "NIIT (Fortesoft) Project",
   },
 ];
 
@@ -196,19 +196,6 @@ export const EXPERIENCES: ExperienceItem[] = [
       "Support computer systems and classroom technology.",
       "Introduce students to computer hardware, digital literacy, and mobile device components.",
     ],
-  },
-  {
-    id: "niit-intern",
-    role: "Frontend Developer Intern",
-    organization: "NIIT (Fortesoft)",
-    period: "2025",
-    location: "Ibadan, Nigeria",
-    isPrimary: true,
-    highlights: [
-      "Completed practical frontend and mobile application development using Flutter and Dart.",
-      "Designed and built mobile interfaces and application logic for internship projects.",
-    ],
-    featuredProjects: ["Super Calculator", "Notifier", "Location Finder"],
   },
   {
     id: "lajotech",

@@ -26,7 +26,7 @@ export function Projects() {
         <SectionHeading
           index="03 / Projects"
           title="Featured Projects"
-          subtitle="A selection of web and mobile projects built during my internship, coursework, and self-directed learning."
+          subtitle="A selection of web and mobile projects from professional work, coursework, and self-directed learning."
         />
 
         {/* Filter tabs */}

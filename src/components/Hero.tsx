@@ -80,7 +80,7 @@ export function Hero() {
             <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-6 shadow-xl">
               <div className="flex items-center justify-between border-b border-slate-800 pb-4 mb-5">
                 <span className="font-mono text-xs uppercase tracking-wider text-slate-400">
-                  Developer Profile
+                  AI Engineering Focus
                 </span>
                 <span className="inline-flex items-center gap-1.5 font-mono text-xs text-teal-400">
                   <span className="h-2 w-2 rounded-full bg-teal-400" />
@@ -94,9 +94,9 @@ export function Hero() {
                     <Code2 className="h-4 w-4" />
                   </div>
                   <div>
-                    <p className="text-sm font-medium text-slate-100">Web Development</p>
+                    <p className="text-sm font-medium text-slate-100">AI &amp; Workflow Automation</p>
                     <p className="text-xs text-slate-400 mt-0.5">
-                      HTML5, CSS3, JavaScript, Python &amp; Flask foundations
+                      Exploring AI-powered applications, agentic workflows, and process automation
                     </p>
                   </div>
                 </div>
@@ -108,7 +108,7 @@ export function Hero() {
                   <div>
                     <p className="text-sm font-medium text-slate-100">Mobile Applications</p>
                     <p className="text-xs text-slate-400 mt-0.5">
-                      Flutter &amp; Dart projects from NIIT (Fortesoft) internship
+                      Flutter &amp; Dart projects developed with NIIT (Fortesoft)
                     </p>
                   </div>
                 </div>
