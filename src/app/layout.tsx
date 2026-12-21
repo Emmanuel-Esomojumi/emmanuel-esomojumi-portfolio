@@ -2,14 +2,19 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Emmanuel Esomojumi | Software Developer",
+  title:
+    "Emmanuel Sunday Esomojumi — AI Engineer | Automation & Agentic AI Workflows | Software Development | Intelligent Business Solutions",
   description:
-    "Portfolio of Emmanuel Esomojumi — Software Developer, Web & Mobile Application Developer, and ICT & Programming Instructor based in Lagos, Nigeria.",
+    "AI Engineer based in Lagos, Nigeria, exploring AI-powered applications, agentic AI workflows, business process automation, and API-driven solutions, grounded in software development, IT support, and digital technology education.",
   keywords: [
-    "Emmanuel Esomojumi",
-    "Software Developer",
-    "Web Developer",
-    "Mobile Application Developer",
+    "Emmanuel Sunday Esomojumi",
+    "AI Engineer",
+    "Workflow Automation",
+    "Agentic AI Workflows",
+    "Business Process Automation",
+    "Intelligent Business Solutions",
+    "Artificial Intelligence",
+    "Software Development",
     "Flutter",
     "Dart",
     "JavaScript",
@@ -17,11 +22,12 @@ export const metadata: Metadata = {
     "Lagos Nigeria",
     "BYU-Idaho",
   ],
-  authors: [{ name: "Emmanuel Esomojumi" }],
+  authors: [{ name: "Emmanuel Sunday Esomojumi" }],
   openGraph: {
-    title: "Emmanuel Esomojumi | Software Developer",
+    title:
+      "Emmanuel Sunday Esomojumi — AI Engineer | Automation & Agentic AI Workflows | Software Development | Intelligent Business Solutions",
     description:
-      "Software Developer | Web & Mobile Application Developer | Aspiring Software Engineer based in Lagos, Nigeria.",
+      "AI Engineer based in Lagos, Nigeria, exploring AI-powered applications, agentic AI workflows, business process automation, and API-driven solutions.",
     type: "website",
     locale: "en_NG",
   },

@@ -9,7 +9,7 @@ export function Education() {
         <SectionHeading
           index="05 / Education"
           title="Education"
-          subtitle="Formal software development studies underpinning my practical work."
+          subtitle="Software development studies and certificates from BYU-Idaho and BYU-Pathway."
         />
 
         <div className="max-w-2xl">
@@ -45,6 +45,15 @@ export function Education() {
                     <CalendarDays className="h-4 w-4 text-slate-500" />
                     {EDUCATION.expectedGraduation}
                   </span>
+                </div>
+
+                <div className="mt-4 border-t border-slate-800 pt-4">
+                  <h4 className="text-sm font-medium text-slate-200">Certificates</h4>
+                  <ul className="mt-2 space-y-2 text-sm text-slate-400">
+                    {EDUCATION.credentials.map((credential) => (
+                      <li key={credential}>{credential}</li>
+                    ))}
+                  </ul>
                 </div>
 
                 <p className="mt-4 text-sm text-slate-400 leading-relaxed border-t border-slate-800 pt-4">

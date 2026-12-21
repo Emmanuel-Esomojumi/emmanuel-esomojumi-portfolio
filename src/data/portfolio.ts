@@ -37,20 +37,18 @@ export interface ExperienceItem {
 }
 
 export const PROFILE = {
-  name: "Emmanuel Esomojumi",
+  name: "Emmanuel Sunday Esomojumi",
   initials: "EE",
-  title: "Software Developer",
+  title: "AI Engineer",
   subtitle:
-    "Software Developer | Web & Mobile Application Developer | Aspiring Software Engineer",
+    "— AI Engineer | Automation & Agentic AI Workflows | Software Development | Intelligent Business Solutions",
   location: "Lagos, Nigeria",
   linkedin: "https://linkedin.com/in/esomojumi-emmanuel",
   github: "https://github.com/Emmanuel-Esomojumi",
   heroIntro:
-    "I build clean, responsive web and mobile applications using JavaScript, Python, and Flutter—combining practical software development with hands-on systems support and ICT instruction.",
+    "I explore AI-powered applications, agentic AI workflows, business process automation, and API-driven solutions, grounded in software development, IT support, and digital technology education.",
   aboutParagraphs: [
-    "I am a Software Developer based in Lagos, Nigeria, currently pursuing a Bachelor of Science in Software Development at Brigham Young University–Idaho (expected May 2027). My focus is on building reliable, user-centered web and mobile applications while strengthening my foundations in backend engineering and databases.",
-    "Through my frontend and mobile development internship at NIIT (Fortesoft) in Ibadan, I gained hands-on experience building Flutter and Dart applications such as Super Calculator, Notifier, and Location Finder, alongside web projects including Eko Chamber – Lagos Island, MatchUp, and my WDD131 web project.",
-    "Alongside software development, I serve as an ICT & Programming Instructor at NIIT (Fortesoft), deployed to Greater Scholars International School in Ajah, Lagos, and previously worked as an IT Support Technician at Lajotech. Teaching programming fundamentals and troubleshooting real-world computer systems have sharpened my problem-solving discipline, technical communication, and attention to detail.",
+    "I am an AI Engineer focused on building practical technology solutions that make work smarter, simpler, and more efficient. My work sits at the intersection of Artificial Intelligence, Software Development, Workflow Automation, and Intelligent Systems—exploring AI-powered applications, agentic AI workflows, business process automation, and API-driven solutions. Backed by experience in software development, IT support, and digital technology education, I turn technology into practical solutions that create value.",
   ],
 };
 
@@ -114,20 +112,36 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: "tetris",
+    title: "Retro Neon Tetris",
+    category: "Web Development",
+    description:
+      "A self-contained browser Tetris game with keyboard and touch controls, scoring, hold and next-piece previews, sound effects, and locally saved high scores.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "Canvas", "Web Audio API"],
+    liveUrl: "https://emmanuel-esomojumi.github.io/tetris/",
+    repoUrl: "https://github.com/Emmanuel-Esomojumi/tetris",
+  },
+  {
     id: "eko-chamber",
     title: "Eko Chamber – Lagos Island",
     category: "Web Development",
     description:
-      "A web project focused on presenting business directory details and community information for Lagos Island with clear navigation and structured content.",
+      "A responsive coursework frontend for presenting a Lagos Island business directory and community information using local sample data.",
     technologies: ["HTML5", "CSS3", "JavaScript", "Responsive Web Design"],
+    liveUrl: "https://emmanuel-esomojumi.github.io/wdd231/chamber/",
+    repoUrl: "https://github.com/Emmanuel-Esomojumi/wdd231",
+    context: "BYU-Idaho Coursework",
   },
   {
     id: "matchup",
     title: "MatchUp",
     category: "Web Development",
     description:
-      "A web-based gaming platform project built to deliver interactive browser gameplay and clean user interface flows.",
-    technologies: ["HTML5", "CSS3", "JavaScript", "DOM Manipulation"],
+      "A frontend demo and directory for discovering games, players, and competitions, with searchable listings and locally saved favorites. It does not provide live browser gameplay or backend registrations.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "JSON", "Local Storage"],
+    liveUrl: "https://emmanuel-esomojumi.github.io/wdd231/project/",
+    repoUrl: "https://github.com/Emmanuel-Esomojumi/wdd231",
+    context: "BYU-Idaho Coursework",
   },
   {
     id: "wdd131",
@@ -171,18 +185,16 @@ export const PROJECTS: ProjectItem[] = [
 export const EXPERIENCES: ExperienceItem[] = [
   {
     id: "niit-instructor",
-    role: "ICT & Programming Instructor",
+    role: "Digital Technologies Instructor & IT Support Professional",
     organization: "NIIT (Fortesoft)",
-    period: "January 2026 – Present",
-    location: "Greater Scholars International School, Ajah, Lagos",
+    period: "Jan 2026 – Present",
+    location: "Deployed to Greater Scholars International School, Ajah, Lagos",
     isPrimary: true,
     highlights: [
-      "Teaching programming fundamentals and digital technology.",
-      "Teaching Python, Java, HTML, CSS, and JavaScript fundamentals.",
-      "Teaching computer hardware and digital literacy.",
-      "Introducing students to GSM technology and mobile device components.",
-      "Preparing practical exercises, learning materials, and assessments.",
-      "Supporting computer systems and classroom technology.",
+      "Teach programming fundamentals and digital technologies.",
+      "Prepare practical exercises, learning materials, and assessments.",
+      "Support computer systems and classroom technology.",
+      "Introduce students to computer hardware, digital literacy, and mobile device components.",
     ],
   },
   {
@@ -225,8 +237,12 @@ export const EXPERIENCES: ExperienceItem[] = [
 
 export const EDUCATION = {
   institution: "Brigham Young University–Idaho (BYU-Idaho)",
-  degree: "Bachelor of Science in Software Development",
-  format: "Online programme",
+  degree: "B.S. in Software Development",
+  format: "Online",
   status: "In progress",
-  expectedGraduation: "Expected graduation: May 2027",
+  expectedGraduation: "Expected May 2027",
+  credentials: [
+    "BYU-Idaho Web & Computer Programming Certificate",
+    "BYU-PathwayConnect Certificate",
+  ],
 };

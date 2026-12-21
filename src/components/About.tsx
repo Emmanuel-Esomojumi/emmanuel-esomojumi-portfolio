@@ -7,8 +7,8 @@ export function About() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           index="01 / About"
-          title="Building practical software with strong fundamentals"
-          subtitle="A software developer grounded in hands-on application building, systems support, and technical instruction."
+          title="Practical AI and intelligent business solutions"
+          subtitle="Exploring AI-powered applications, agentic AI workflows, business process automation, and API-driven solutions—grounded in software development, IT support, and digital technology education."
         />
 
         <div className="grid gap-8 lg:grid-cols-12">
@@ -26,19 +26,19 @@ export function About() {
               <ul className="space-y-3 text-sm text-slate-300">
                 <li className="flex items-start gap-2.5">
                   <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-sky-400 shrink-0" />
-                  <span>Responsive web applications with clean JavaScript &amp; DOM architecture</span>
+                  <span>AI-powered applications and API-driven solutions</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-sky-400 shrink-0" />
-                  <span>Cross-platform mobile apps with Flutter &amp; Dart</span>
+                  <span>Agentic AI workflows and business process automation</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-sky-400 shrink-0" />
-                  <span>Growing backend &amp; database proficiency in Python, Flask, and SQL</span>
+                  <span>Software development across web, mobile, and backend foundations</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <span className="mt-1.5 h-1.5 w-1.5 rounded-full bg-sky-400 shrink-0" />
-                  <span>Mentoring students in programming fundamentals &amp; digital technology</span>
+                  <span>IT support and digital technology education</span>
                 </li>
               </ul>
             </div>
