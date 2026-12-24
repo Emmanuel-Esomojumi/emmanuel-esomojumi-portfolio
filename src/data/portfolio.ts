@@ -141,6 +141,24 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: "everyday-ai",
+    title: "Everyday AI",
+    category: "Web Development",
+    description:
+      "A mobile-first voice-friendly Nigerian task prototype for simulated airtime recharge, guided bank transfers, and local sales recording. It supports English and Nigerian Pidgin, browser speech, PWA installation, and offline use.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Fastify",
+      "Prisma",
+      "Supabase",
+      "PostgreSQL",
+      "PWA",
+    ],
+    repoUrl: "https://github.com/Emmanuel-Esomojumi/everyday-ai",
+  },
+  {
     id: "tetris",
     title: "Retro Neon Tetris",
     category: "Web Development",
