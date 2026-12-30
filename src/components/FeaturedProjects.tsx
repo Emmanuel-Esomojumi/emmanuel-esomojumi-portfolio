@@ -27,7 +27,7 @@ export function FeaturedProjects() {
         />
         <div className="grid gap-5 md:grid-cols-2">
           {projects.map((project, index) => (
-            <article key={project.id} className={`group overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/45 transition-all duration-300 hover:-translate-y-1 hover:border-sky-400/35 hover:shadow-xl hover:shadow-black/20 ${index === 0 ? "md:col-span-2 md:grid md:grid-cols-2" : ""}`}>
+            <article key={project.id} className={`group overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/45 transition-all duration-300 hover:-translate-y-1 hover:border-sky-400/35 hover:shadow-xl hover:shadow-black/20 motion-reduce:transform-none motion-reduce:transition-none ${index === 0 ? "md:col-span-2 md:grid md:grid-cols-2" : ""}`}>
               <ProjectArtwork projectId={project.id} compact={index !== 0} />
               <div className="flex flex-col p-5 sm:p-6">
                 <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
