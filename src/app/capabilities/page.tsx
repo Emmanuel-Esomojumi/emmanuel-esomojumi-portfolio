@@ -15,7 +15,7 @@ export default function CapabilitiesPage() {
   return (
     <>
       <Navbar />
-      <main className="mx-auto w-full max-w-6xl flex-1 px-4 pb-20 pt-8 sm:px-6 lg:px-8">
+      <main id="main-content" className="mx-auto w-full max-w-6xl flex-1 px-4 pb-20 pt-8 sm:px-6 lg:px-8">
         <Link href="/" className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-sky-300"><ArrowLeft className="h-4 w-4" /> Back home</Link>
         <div className="mt-10">
           <SectionHeading index="Capabilities / Technology" title="Tools, foundations & areas of focus" subtitle="A practical overview of the technologies and disciplines I work with. Project references appear only where the current portfolio catalogue contains matching technology evidence." />
