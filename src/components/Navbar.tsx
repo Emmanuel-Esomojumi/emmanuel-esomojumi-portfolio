@@ -18,7 +18,11 @@ export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-800/80 bg-[#090d16]/85 backdrop-blur-md">
+    <>
+      <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-3 focus:z-[60] focus:rounded-lg focus:bg-sky-500 focus:px-4 focus:py-3 focus:font-semibold focus:text-slate-950 focus:shadow-xl">
+        Skip to content
+      </a>
+    <header onKeyDown={(event) => { if (event.key === "Escape") setMobileOpen(false); }} className="sticky top-0 z-50 border-b border-slate-800/80 bg-[#090d16]/85 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link href="/" className="group flex items-center gap-2.5 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400">
           <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-sky-400/30 bg-slate-900 font-mono text-xs font-bold text-sky-400 transition-colors group-hover:border-sky-400 group-hover:bg-sky-400/10">
@@ -63,5 +67,6 @@ export function Navbar() {
         </div>
       )}
     </header>
+    </>
   );
 }
