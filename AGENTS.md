@@ -20,6 +20,7 @@ The portfolio is evolving in a **hybrid direction**: a premium, confident founda
 - Project filters should communicate result counts, support combined search and stage filtering, and provide an obvious reset path. Search should include relevant category/context metadata.
 - Hover and focus feedback must remain subtle and respect `prefers-reduced-motion`.
 - Every interactive link and control—including footer links, contact cards, and error-page actions—must have a visible keyboard focus treatment.
+- Primary navigation must clearly identify the current page on desktop and mobile, expose `aria-current="page"` for the active destination, and treat project detail routes as part of the Projects section.
 - Prioritise clarity, trust, credible project evidence, and low-friction contact.
 
 ### Product priorities
