@@ -266,12 +266,8 @@ export function Contact() {
                 <MessageCircle className="h-5 w-5" />
               </div>
               <h3 className="text-lg font-semibold text-slate-100">
-                Prefer a direct conversation?
+                You can also reach out via WhatsApp.
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-slate-400">
-                You don't have to fill out a form. Send me a WhatsApp message
-                instead and tell me what you'd like to discuss.
-              </p>
             </div>
 
             <a
@@ -281,14 +277,10 @@ export function Contact() {
               className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-lg border border-emerald-400/40 bg-emerald-400/10 px-5 py-3 text-sm font-semibold text-emerald-300 transition hover:border-emerald-300/70 hover:bg-emerald-400/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-950 motion-reduce:transition-none"
             >
               <MessageCircle className="h-4 w-4" />
-              Chat on WhatsApp
+              Message on WhatsApp
               <ArrowRight className="h-4 w-4" />
             </a>
 
-            <p className="mt-auto pt-8 text-xs leading-relaxed text-slate-500">
-              For detailed project requests, the form helps me understand your
-              needs before we talk. For a quick question, WhatsApp is welcome.
-            </p>
           </aside>
         </div>
 
