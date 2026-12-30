@@ -61,11 +61,9 @@ export function Contact() {
               <Mail className="h-4 w-4" />
             </div>
             <div>
-              <p className="text-sm font-medium text-slate-200">Open to opportunities</p>
+              <p className="text-sm font-medium text-slate-200">Open to Strategic Collaborations &amp; Business Opportunities</p>
               <p className="text-sm text-slate-400 mt-1 leading-relaxed">
-                I am actively developing my skills and open to entry-level software development
-                roles, collaborative projects, and freelance web work. The best way to reach
-                me is via LinkedIn.
+                I welcome opportunities to collaborate with forward-thinking businesses, teams, and professionals to develop intelligent software solutions, automate business processes, and solve practical challenges through technology. Whether it's AI-powered applications, agentic workflows, business automation, or custom software development, I'm interested in building solutions that create measurable value. Let's connect and explore what's possible.
               </p>
             </div>
           </div>
