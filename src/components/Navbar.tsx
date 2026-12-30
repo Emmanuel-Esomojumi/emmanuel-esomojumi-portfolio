@@ -14,7 +14,9 @@ const NAV_LINKS = [
   { label: "Contact", href: "/contact" },
 ];
 
-export function Navbar() {
+type NavbarPage = "home" | "projects" | "capabilities" | "about" | "contact";
+
+export function Navbar({ activePage }: { activePage: NavbarPage }) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
@@ -35,7 +37,7 @@ export function Navbar() {
 
         <nav aria-label="Primary navigation" className="hidden items-center gap-1 md:flex">
           {NAV_LINKS.map((item) => (
-            <Link key={item.href} href={item.href} className="rounded-md px-3 py-2 text-sm text-slate-300 transition-colors hover:text-sky-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400">
+            <Link key={item.href} href={item.href} aria-current={activePage === (item.href === "/" ? "home" : item.href.slice(1)) ? "page" : undefined} className={`relative rounded-md px-3 py-2 text-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 ${activePage === (item.href === "/" ? "home" : item.href.slice(1)) ? "bg-sky-400/10 text-sky-300 after:absolute after:inset-x-3 after:-bottom-[9px] after:h-0.5 after:rounded-full after:bg-sky-400" : "text-slate-300 hover:text-sky-400"}`}>
               {item.label}
             </Link>
           ))}
@@ -55,7 +57,7 @@ export function Navbar() {
         <div id="mobile-navigation" className="border-t border-slate-800/80 bg-[#090d16] px-4 py-4 md:hidden">
           <nav aria-label="Mobile navigation" className="flex flex-col gap-1">
             {NAV_LINKS.map((item) => (
-              <Link key={item.href} href={item.href} onClick={() => setMobileOpen(false)} className="rounded-lg px-3 py-2.5 text-sm text-slate-300 transition-colors hover:bg-slate-900/70 hover:text-sky-400">
+              <Link key={item.href} href={item.href} onClick={() => setMobileOpen(false)} aria-current={activePage === (item.href === "/" ? "home" : item.href.slice(1)) ? "page" : undefined} className={`rounded-lg border-l-2 px-3 py-2.5 text-sm transition-colors ${activePage === (item.href === "/" ? "home" : item.href.slice(1)) ? "border-sky-400 bg-sky-400/10 pl-2.5 text-sky-300" : "border-transparent text-slate-300 hover:bg-slate-900/70 hover:text-sky-400"}`}>
                 {item.label}
               </Link>
             ))}
