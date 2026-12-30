@@ -1,0 +1,101 @@
+interface ProjectArtworkProps {
+  projectId: string;
+  compact?: boolean;
+}
+
+export function ProjectArtwork({ projectId, compact = false }: ProjectArtworkProps) {
+  const heightClass = compact ? "h-36 sm:h-40" : "h-48 sm:h-56";
+
+  if (projectId === "tetris") {
+    return (
+      <div aria-hidden="true" className={`relative flex ${heightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_50%_45%,rgba(56,189,248,0.17),transparent_65%),linear-gradient(135deg,#0b1424,#11152b)]`}>
+        <div className="absolute inset-0 opacity-20 [background-image:linear-gradient(rgba(148,163,184,.16)_1px,transparent_1px),linear-gradient(90deg,rgba(148,163,184,.16)_1px,transparent_1px)] [background-size:24px_24px]" />
+        <svg viewBox="0 0 340 190" className="relative h-full max-w-full" fill="none">
+          <g stroke="#38bdf8" strokeOpacity=".2">
+            <rect x="102" y="12" width="136" height="166" rx="8" />
+            {Array.from({ length: 5 }).map((_, i) => <path key={i} d={`M${102 + (i + 1) * 22.66} 12V178`} />)}
+            {Array.from({ length: 7 }).map((_, i) => <path key={i} d={`M102 ${12 + (i + 1) * 20.75}H238`} />)}
+          </g>
+          <g stroke="#06111f" strokeWidth="2">
+            <rect x="124" y="116" width="21" height="21" rx="3" fill="#22d3ee" />
+            <rect x="146" y="116" width="21" height="21" rx="3" fill="#22d3ee" />
+            <rect x="168" y="116" width="21" height="21" rx="3" fill="#22d3ee" />
+            <rect x="168" y="94" width="21" height="21" rx="3" fill="#22d3ee" />
+            <rect x="190" y="138" width="21" height="21" rx="3" fill="#a78bfa" />
+            <rect x="168" y="138" width="21" height="21" rx="3" fill="#a78bfa" />
+            <rect x="146" y="138" width="21" height="21" rx="3" fill="#a78bfa" />
+            <rect x="124" y="160" width="21" height="18" rx="3" fill="#f472b6" />
+            <rect x="146" y="160" width="21" height="18" rx="3" fill="#f472b6" />
+            <rect x="168" y="160" width="21" height="18" rx="3" fill="#f472b6" />
+            <rect x="190" y="160" width="21" height="18" rx="3" fill="#f472b6" />
+            <rect x="190" y="50" width="21" height="21" rx="3" fill="#facc15" />
+            <rect x="190" y="72" width="21" height="21" rx="3" fill="#facc15" />
+            <rect x="212" y="72" width="21" height="21" rx="3" fill="#facc15" />
+            <rect x="168" y="72" width="21" height="21" rx="3" fill="#facc15" />
+          </g>
+          <path d="M266 49h35M266 57h23M266 65h30" stroke="#67e8f9" strokeOpacity=".6" strokeWidth="2" strokeLinecap="round" />
+          <circle cx="280" cy="128" r="19" stroke="#a78bfa" strokeOpacity=".5" />
+          <path d="M271 128h18M280 119v18" stroke="#a78bfa" strokeOpacity=".7" strokeWidth="2" />
+        </svg>
+        <span className="absolute bottom-4 left-5 font-mono text-[10px] uppercase tracking-[.25em] text-cyan-200/70">Arcade / 01</span>
+      </div>
+    );
+  }
+
+  if (projectId === "ipay-naija") {
+    return (
+      <div aria-hidden="true" className={`relative flex ${heightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_70%_40%,rgba(45,212,191,.16),transparent_60%),linear-gradient(135deg,#0b1722,#101b2b)]`}>
+        <div className="absolute -right-10 -top-16 h-48 w-48 rounded-full border border-teal-300/10" />
+        <div className="absolute -right-3 -top-9 h-32 w-32 rounded-full border border-teal-300/10" />
+        <div className="relative flex h-[82%] w-40 flex-col rounded-[1.4rem] border border-slate-500/60 bg-slate-950/90 p-3 shadow-2xl shadow-black/50">
+          <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-slate-700" />
+          <div className="flex items-center justify-between text-[8px] text-slate-400"><span>ipay naija</span><span>•••</span></div>
+          <div className="mt-3 rounded-xl border border-teal-300/20 bg-teal-300/10 p-3">
+            <span className="text-[8px] text-teal-200/70">Available balance</span>
+            <div className="mt-1 text-lg font-semibold tracking-tight text-white">₦ •••••</div>
+            <div className="mt-2 h-1 w-12 rounded bg-teal-300/50" />
+          </div>
+          <div className="mt-3 grid grid-cols-3 gap-2">
+            {["↗", "▦", "＋"].map((item) => <span key={item} className="flex h-8 items-center justify-center rounded-lg border border-slate-700 bg-slate-800 text-xs text-teal-200">{item}</span>)}
+          </div>
+          <div className="mt-3 space-y-2">
+            <div className="h-2 w-2/3 rounded bg-slate-700" />
+            <div className="h-2 w-full rounded bg-slate-800" />
+            <div className="h-2 w-4/5 rounded bg-slate-800" />
+          </div>
+        </div>
+        <span className="absolute bottom-4 left-5 font-mono text-[10px] uppercase tracking-[.25em] text-teal-200/70">Everyday digital / 02</span>
+      </div>
+    );
+  }
+
+  if (projectId === "automotive-platform") {
+    return (
+      <div aria-hidden="true" className={`relative flex ${heightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_50%_70%,rgba(56,189,248,.16),transparent_58%),linear-gradient(135deg,#111827,#0b1220)]`}>
+        <div className="absolute inset-x-10 bottom-7 h-px bg-gradient-to-r from-transparent via-sky-300/40 to-transparent" />
+        <svg viewBox="0 0 360 180" className="relative w-[88%] max-w-lg" fill="none">
+          <path d="M65 111l18-37c4-8 11-13 20-15l48-10c11-2 22-1 32 4l45 23 48 8c11 2 20 10 23 21l5 15H58z" fill="#1e293b" stroke="#7dd3fc" strokeOpacity=".8" strokeWidth="2" />
+          <path d="M111 76l44-9c9-2 18-1 26 3l34 18H98z" fill="#0b1726" stroke="#38bdf8" strokeOpacity=".55" />
+          <path d="M218 91h52c9 0 17 6 20 14l2 7h-74z" fill="#0b1726" stroke="#38bdf8" strokeOpacity=".55" />
+          <path d="M62 117h248" stroke="#bae6fd" strokeOpacity=".55" strokeWidth="2" />
+          <circle cx="111" cy="126" r="18" fill="#090d16" stroke="#94a3b8" strokeWidth="5" />
+          <circle cx="267" cy="126" r="18" fill="#090d16" stroke="#94a3b8" strokeWidth="5" />
+          <circle cx="111" cy="126" r="5" fill="#38bdf8" />
+          <circle cx="267" cy="126" r="5" fill="#38bdf8" />
+          <path d="M73 101h18M293 104h14" stroke="#f8fafc" strokeOpacity=".75" strokeWidth="3" strokeLinecap="round" />
+        </svg>
+        <span className="absolute bottom-4 left-5 font-mono text-[10px] uppercase tracking-[.25em] text-sky-200/70">Automotive / 03</span>
+      </div>
+    );
+  }
+
+  const label = projectId === "matchup" ? "DISCOVERY / 04" : projectId === "eko-chamber" ? "COMMUNITY / 05" : "CATALOGUE / 06";
+  return (
+    <div aria-hidden="true" className={`relative flex ${heightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_70%_25%,rgba(56,189,248,.13),transparent_60%),linear-gradient(135deg,#101827,#0b1220)]`}>
+      <div className="grid w-44 grid-cols-3 gap-2 opacity-80">
+        {Array.from({ length: 9 }).map((_, i) => <span key={i} className={`h-10 rounded-lg border ${i === 4 ? "border-sky-300/40 bg-sky-300/15" : "border-slate-700 bg-slate-800/60"}`} />)}
+      </div>
+      <span className="absolute bottom-4 left-5 font-mono text-[10px] uppercase tracking-[.25em] text-sky-200/70">{label}</span>
+    </div>
+  );
+}
