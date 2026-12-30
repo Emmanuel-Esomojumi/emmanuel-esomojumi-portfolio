@@ -38,6 +38,9 @@ The existing colour scheme is retained. The goal is to make the portfolio feel i
 - Capability categories link to project records only where technology names match the current project catalogue. Areas without matching project evidence are labelled transparently.
 - The build-process section describes the working methodology and explicitly avoids implying every project has completed every stage.
 - The hero and navigation now lead visitors into the multi-page portfolio structure.
+- The capabilities page presents grouped skills alongside exact project-technology matches, keeping skills distinct from verified project evidence.
+- The About page uses a concise professional narrative and separates core focus areas from work history.
+- Experience and education sections distinguish the current role, previous experience, an in-progress degree, and completed certificates.
 - The site continues to use the existing Next.js, React, TypeScript, Tailwind CSS, and Lucide stack.
 
 ## Experience and education
