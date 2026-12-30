@@ -41,6 +41,7 @@ The existing colour scheme is retained. The goal is to make the portfolio feel i
 - Capability categories link to project records only where technology names match the current project catalogue. Areas without matching project evidence are labelled transparently.
 - The build-process section describes the working methodology and explicitly avoids implying every project has completed every stage.
 - The hero and navigation lead visitors into the multi-page portfolio structure.
+- The contact section includes a Formspree-powered enquiry form with client-side submission feedback, accessible validation, a spam honeypot, and a direct WhatsApp alternative.
 - Primary navigation identifies the current route with an accent-colour state and underline on desktop, plus a clear active marker in the mobile menu.
 - The capabilities page presents grouped skills alongside exact project-technology matches, keeping skills distinct from verified project evidence.
 - The About page uses a concise professional narrative and separates core focus areas from work history.
