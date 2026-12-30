@@ -37,6 +37,7 @@ The existing colour scheme is retained. The goal is to make the portfolio feel i
 - Project discovery retains live text search and stage filters for active builds, live demos, and coursework demonstrations.
 - Project discovery now shows live counts for each stage filter, searches category and context as well as titles and technologies, and offers a single reset for combined search/filter state.
 - Featured project cards and the build-process steps use restrained hover feedback and reduced-motion-aware transitions.
+- Contact cards, footer navigation, and 404 actions provide clear keyboard focus indicators; interactive transitions are kept lightweight and reduced-motion-aware.
 - Capability categories link to project records only where technology names match the current project catalogue. Areas without matching project evidence are labelled transparently.
 - The build-process section describes the working methodology and explicitly avoids implying every project has completed every stage.
 - The hero and navigation now lead visitors into the multi-page portfolio structure.
