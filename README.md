@@ -28,16 +28,24 @@ The existing colour scheme is retained. The goal is to make the portfolio feel i
 - No invented metrics, testimonials, clients, or project outcomes.
 - Project status must be visible and honest: in-progress work, coursework demonstrations, and completed projects must not be presented as equivalent.
 
+### Implemented foundation
+
+- Project discovery now supports live text search across project names, descriptions, context, and technologies.
+- Status filters separate active builds, live demos, and coursework demonstrations.
+- Each project card displays its current stage, technology stack, and only the live/source links that are available.
+- The hero focus panel now presents AI automation, software/product engineering, and education/IT support without implying that unavailable Flutter projects are part of the public portfolio.
+- The experience remains based on the existing Next.js, React, TypeScript, Tailwind CSS, and Lucide stack.
+
 ### Planned evolution
 
-1. **Project discovery:** stronger project presentation, useful filters, featured work, and clear live/source links.
+1. **Project discovery:** add richer previews and selected case-study entry points.
 2. **Case studies:** explain each selected project's problem, role, approach, architecture, decisions, and verifiable outcomes.
 3. **Capability explorer:** connect technical capabilities to real project evidence.
 4. **Build process:** make the understand → architect → build → test → deploy → improve approach easy to explore.
 5. **Navigation and contact:** add useful navigation enhancements and a low-friction collaboration enquiry experience.
 6. **Current work:** consider a build log or now section when there is meaningful information to share.
 
-These are product priorities, not a claim that the features have already been implemented.
+These are product priorities, not a claim that the planned features have already been implemented.
 
 ## Experience and education
 
