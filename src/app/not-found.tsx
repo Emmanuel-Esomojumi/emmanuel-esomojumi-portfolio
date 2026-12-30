@@ -7,7 +7,7 @@ export default function NotFound() {
   return (
     <>
       <Navbar />
-      <main className="flex flex-1 items-center justify-center px-4 py-24">
+      <main id="main-content" className="flex flex-1 items-center justify-center px-4 py-24">
         <div className="max-w-lg text-center">
           <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl border border-sky-400/20 bg-sky-400/10 text-sky-300"><Compass className="h-7 w-7" /></div>
           <p className="mt-6 font-mono text-xs uppercase tracking-[.2em] text-sky-400">404 / Page not found</p>
