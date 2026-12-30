@@ -10,16 +10,23 @@ export interface SkillCategory {
 }
 
 export type ProjectCategory = "Web Development";
+export type ProjectStage =
+  | "In development"
+  | "In progress"
+  | "Live demo"
+  | "Coursework demo";
 
 export interface ProjectItem {
   id: string;
   title: string;
   category: ProjectCategory;
+  stage: ProjectStage;
   description: string;
   technologies: string[];
   liveUrl?: string;
   repoUrl?: string;
   context?: string;
+  featured?: boolean;
 }
 
 export interface ExperienceItem {
@@ -144,6 +151,8 @@ export const PROJECTS: ProjectItem[] = [
     id: "ipay-naija",
     title: "iPay Naija",
     category: "Web Development",
+    stage: "In development",
+    featured: true,
     description:
       "A mobile-first Nigerian digital product in development, exploring accessible everyday payment and utility experiences. The project is being built iteratively; features and integrations will be described as they are implemented and verified.",
     technologies: [
@@ -157,12 +166,13 @@ export const PROJECTS: ProjectItem[] = [
       "PWA",
     ],
     repoUrl: "https://github.com/Emmanuel-Esomojumi/everyday-ai",
-    context: "Independent Product · In Development",
+    context: "Independent Product",
   },
   {
     id: "automotive-platform",
     title: "Automotive Web Application",
     category: "Web Development",
+    stage: "In progress",
     description:
       "A responsive automotive dealership website and enquiry platform designed around vehicle discovery, vehicle-related enquiries, and service appointment requests. Backend integration, deployment, and launch verification remain in progress. This is an independent build awaiting client review; it is not presented as an approved client delivery.",
     technologies: [
@@ -173,12 +183,13 @@ export const PROJECTS: ProjectItem[] = [
       "Express",
       "PostgreSQL",
     ],
-    context: "Independent Build · In Progress",
+    context: "Independent Build",
   },
   {
     id: "tetris",
     title: "Retro Neon Tetris",
     category: "Web Development",
+    stage: "Live demo",
     description:
       "A self-contained browser Tetris game with keyboard and touch controls, scoring, hold and next-piece previews, sound effects, and locally saved high scores.",
     technologies: ["HTML5", "CSS3", "JavaScript", "Canvas", "Web Audio API"],
@@ -189,6 +200,7 @@ export const PROJECTS: ProjectItem[] = [
     id: "eko-chamber",
     title: "Eko Chamber Demo – Lagos Business Directory",
     category: "Web Development",
+    stage: "Coursework demo",
     description:
       "A responsive chamber website concept with sample business profiles, Lagos discovery cards, membership dialogs, and a one-time browser form preview. Listings and event concepts are illustrative; no real applications are submitted.",
     technologies: ["HTML5", "CSS3", "JavaScript", "JSON", "Open-Meteo", "sessionStorage"],
@@ -200,22 +212,24 @@ export const PROJECTS: ProjectItem[] = [
     id: "matchup",
     title: "MatchUp",
     category: "Web Development",
+    stage: "Coursework demo",
     description:
       "A frontend demo and directory for discovering games, players, and competitions, with searchable listings and locally saved favorites. It does not provide live browser gameplay or backend registrations.",
     technologies: ["HTML5", "CSS3", "JavaScript", "JSON", "Local Storage"],
     liveUrl: "https://emmanuel-esomujumi.github.io/wdd231/project/",
-    repoUrl: "https://github.com/Emmanuel-Esomujumi/wdd231",
+    repoUrl: "https://github.com/Emmanuel-Esomojumi/wdd231",
     context: "BYU-Idaho Coursework",
   },
   {
     id: "makershelf",
     title: "MakerShelf – Robotics & Tech Catalogue",
     category: "Web Development",
+    stage: "Coursework demo",
     description:
       "A responsive sample catalogue with product search, category filters, browser-saved favorites, and a one-time review preview. Product data is illustrative; there is no real store, checkout, or API key.",
     technologies: ["HTML5", "CSS3", "JavaScript", "JSON", "localStorage", "sessionStorage"],
     liveUrl: "https://emmanuel-esomujumi.github.io/wdd131/project/",
-    repoUrl: "https://github.com/Emmanuel-Esomujumi/wdd131",
+    repoUrl: "https://github.com/Emmanuel-Esomojumi/wdd131",
     context: "BYU-Idaho Coursework",
   },
 ];
