@@ -5,7 +5,7 @@ const STEPS = [
   { number: "01", title: "Understand", detail: "Clarify the problem, people, constraints, and outcome that matter.", icon: Compass },
   { number: "02", title: "Architect", detail: "Shape the experience, system boundaries, data, and technical approach.", icon: DraftingCompass },
   { number: "03", title: "Build", detail: "Turn the plan into a usable product with maintainable foundations.", icon: Code2 },
-  { number: "04", title: "Test", detail: "Check behaviour, edge cases, accessibility, and performance.", icon: TestTube2 },
+  { number: "04", title: "Test", detail: "Check behaviour, edge cases, accessibility, and performance.", icon: ShieldCheck },
   { number: "05", title: "Deploy", detail: "Prepare a reliable release and make the solution available to its users.", icon: Rocket },
   { number: "06", title: "Improve", detail: "Learn from feedback, monitor what matters, and iterate deliberately.", icon: RefreshCw },
 ];
