@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Link from "next/link";
 import {
   ArrowUpRight,
   Code2,
@@ -190,6 +191,13 @@ export function Projects() {
                   </div>
 
                   <div className="flex flex-wrap items-center gap-3 border-t border-slate-800 pt-4">
+                    <Link
+                      href={`/projects/${project.id}`}
+                      className="inline-flex items-center gap-1.5 rounded-md text-sm font-semibold text-sky-400 transition-colors hover:text-sky-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+                    >
+                      Project details
+                      <ArrowUpRight className="h-4 w-4" />
+                    </Link>
                     {project.liveUrl && (
                       <a
                         href={project.liveUrl}
