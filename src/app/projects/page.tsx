@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function ProjectsPage() {
   return (
     <>
-      <Navbar />
+      <Navbar activePage="projects" />
       <main id="main-content">
         <div className="mx-auto max-w-6xl px-4 pt-8 sm:px-6 lg:px-8">
           <Link href="/" className="inline-flex items-center gap-2 text-sm text-slate-400 transition-colors hover:text-sky-300"><ArrowLeft className="h-4 w-4" /> Back home</Link>
