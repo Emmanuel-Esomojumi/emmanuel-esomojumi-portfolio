@@ -57,7 +57,7 @@ These are product priorities, not a claim that the features have already been im
 
 These entries describe the currently catalogued work and should be kept accurate as projects evolve. Coursework and frontend demonstrations must not be represented as production backend services.
 
-The automotive project is currently kept under its development repository name, `automobile-app`. Its public client-facing name and attribution should only be changed to **Phederal Automobile** after the business has reviewed and approved the work. The repository is private and is not linked from the public portfolio at this stage.
+The automotive project is currently kept under its development repository name, `automobile-app`. Its public client-facing name and attribution should only be changed to **Phederal Automobile** after the business has reviewed and approved the work. A source link is intentionally omitted until its public availability and the appropriate sharing status are confirmed.
 
 **Portfolio curation note:** Flutter projects are intentionally omitted from the public project catalogue because their source code is currently unavailable. This does not delete or alter any separate GitHub repositories. Flutter and Dart remain in the skills list for now; listing a skill is distinct from claiming a project is available to showcase.
 
