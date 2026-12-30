@@ -16,7 +16,7 @@ const NAV_LINKS = [
 
 type NavbarPage = "home" | "projects" | "capabilities" | "about" | "contact";
 
-export function Navbar({ activePage }: { activePage: NavbarPage }) {
+export function Navbar({ activePage }: { activePage?: NavbarPage }) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
