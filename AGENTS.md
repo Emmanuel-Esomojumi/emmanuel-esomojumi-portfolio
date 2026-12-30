@@ -21,12 +21,17 @@ The portfolio is evolving in a **hybrid direction**: a premium, confident founda
 
 ### Product priorities
 1. Improve the hero and first-impression narrative without exaggerating experience or outcomes.
-2. Turn project discovery into a strong interactive experience with clear categories, useful previews, and evidence-backed project details.
+2. Evolve project discovery with strong interactive search and filters, clear previews, and evidence-backed project details.
 3. Add project case studies that explain the problem, role, approach, technical decisions, and verifiable results.
 4. Connect capabilities to actual project evidence.
 5. Present the solution-building process in a clear, interactive way.
 6. Add useful navigation enhancements and a low-friction contact experience.
 7. Consider a current-work/build-log section when there is meaningful, current material to show.
+
+### Current implementation baseline
+- The hero focus panel covers AI/workflow automation, software/product engineering, and education/IT support. Do not describe unavailable Flutter projects as portfolio evidence.
+- Project discovery is a Client Component with live text search and filters for all work, active builds, live demos, and coursework. It displays stage labels, technologies, and only the available live/source links.
+- Project stage data belongs in the central `src/data/portfolio.ts` catalogue. Keep stage labels accurate when project status changes.
 
 ### Content integrity
 - Do not present a project as production-ready, deployed, or independently verifiable unless the available evidence supports that claim.
@@ -38,6 +43,8 @@ The portfolio is evolving in a **hybrid direction**: a premium, confident founda
 - Retain the existing Next.js, React, TypeScript, Tailwind CSS, and Lucide stack unless a proposed addition provides a concrete benefit.
 - Prefer small, maintainable components and progressive enhancement.
 - Protect performance, static-export compatibility, mobile usability, and the existing GitHub Pages deployment.
+- The installed Next.js 16 guides confirm that pages/layouts are Server Components by default; use Client Components only for state, event handlers, browser APIs, or hooks, and keep client boundaries as narrow as practical.
+- This site uses `output: "export"` and deploys the generated `out` directory to GitHub Pages. Avoid features that require a running Node.js server, including request-dependent route handlers and Server Actions. Browser APIs must only be accessed safely on the client (for example, inside effects).
 - Before changing Next.js, React component, routing, metadata, or framework configuration code, inspect the relevant guide in the installed version under `node_modules/next/dist/docs/` as required by the generated rules above. Do not substitute remembered APIs or generic online documentation for this version-specific check.
 - In a remote-only GitHub workflow, do not guess at the installed documentation. Request the relevant local guide from the project owner, or defer framework-dependent edits while continuing with content and documentation changes that do not alter framework behaviour.
 - Run the available lint and production build checks after implementation when a runnable environment is available; never report checks as passed unless they were actually run.
