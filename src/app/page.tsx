@@ -10,7 +10,7 @@ export default function HomePage() {
   return (
     <>
       <Navbar />
-      <main aria-label="AI engineering and software development portfolio">
+      <main id="main-content" aria-label="AI engineering and software development portfolio">
         <Hero />
         <FeaturedProjects />
         <CapabilitiesPreview />
