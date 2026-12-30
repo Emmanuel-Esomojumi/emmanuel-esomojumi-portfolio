@@ -14,8 +14,8 @@ export default function NotFound() {
           <h1 className="mt-3 text-3xl font-bold tracking-tight text-white">This route isn’t on the map.</h1>
           <p className="mt-3 text-sm leading-relaxed text-slate-400">The page may have moved, or the address may be incorrect. You can return to the homepage or browse the project library.</p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
-            <Link href="/" className="inline-flex items-center gap-2 rounded-lg bg-sky-500 px-4 py-2.5 text-sm font-semibold text-slate-950 hover:bg-sky-400"><ArrowLeft className="h-4 w-4" /> Home</Link>
-            <Link href="/projects" className="rounded-lg border border-slate-700 px-4 py-2.5 text-sm text-slate-200 hover:border-slate-500">Browse projects</Link>
+            <Link href="/" className="inline-flex items-center gap-2 rounded-lg bg-sky-500 px-4 py-2.5 text-sm font-semibold text-slate-950 transition-colors hover:bg-sky-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#090d16]"><ArrowLeft className="h-4 w-4" /> Home</Link>
+            <Link href="/projects" className="rounded-lg border border-slate-700 px-4 py-2.5 text-sm text-slate-200 transition-colors hover:border-slate-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 focus-visible:ring-offset-[#090d16]">Browse projects</Link>
           </div>
         </div>
       </main>
