@@ -43,20 +43,21 @@ export function ProjectArtwork({ projectId, compact = false }: ProjectArtworkPro
   }
 
   if (projectId === "ipay-naija") {
+    const ipayHeightClass = compact ? "h-48 sm:h-52" : "h-64 sm:h-72";
     return (
-      <div aria-hidden="true" className={`relative flex ${heightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_70%_40%,rgba(45,212,191,.16),transparent_60%),linear-gradient(135deg,#0b1722,#101b2b)]`}>
+      <div aria-hidden="true" className={`relative flex ${ipayHeightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_70%_40%,rgba(45,212,191,.16),transparent_60%),linear-gradient(135deg,#0b1722,#101b2b)]`}>
         <div className="absolute -right-10 -top-16 h-48 w-48 rounded-full border border-teal-300/10" />
         <div className="absolute -right-3 -top-9 h-32 w-32 rounded-full border border-teal-300/10" />
-        <div className="relative flex h-[82%] w-40 flex-col rounded-[1.4rem] border border-slate-500/60 bg-slate-950/90 p-3 shadow-2xl shadow-black/50">
+        <div className="relative flex h-[88%] aspect-[9/19] w-auto max-w-[42%] flex-col rounded-[1.8rem] border border-slate-500/60 bg-slate-950/90 p-2.5 shadow-2xl shadow-black/50">
           <div className="mx-auto mb-3 h-1 w-10 rounded-full bg-slate-700" />
           <div className="flex items-center justify-between text-[8px] text-slate-400"><span>ipay naija</span><span>•••</span></div>
-          <div className="mt-3 rounded-xl border border-teal-300/20 bg-teal-300/10 p-3">
+          <div className="mt-2 rounded-xl border border-teal-300/20 bg-teal-300/10 p-2.5">
             <span className="text-[8px] text-teal-200/70">Available balance</span>
             <div className="mt-1 text-lg font-semibold tracking-tight text-white">₦ •••••</div>
             <div className="mt-2 h-1 w-12 rounded bg-teal-300/50" />
           </div>
-          <div className="mt-3 grid grid-cols-3 gap-2">
-            {["↗", "▦", "＋"].map((item) => <span key={item} className="flex h-8 items-center justify-center rounded-lg border border-slate-700 bg-slate-800 text-xs text-teal-200">{item}</span>)}
+          <div className="mt-2.5 grid grid-cols-3 gap-1.5">
+            {["↗", "▦", "＋"].map((item) => <span key={item} className="flex h-7 items-center justify-center rounded-lg border border-slate-700 bg-slate-800 text-xs text-teal-200">{item}</span>)}
           </div>
           <div className="mt-3 space-y-2">
             <div className="h-2 w-2/3 rounded bg-slate-700" />
