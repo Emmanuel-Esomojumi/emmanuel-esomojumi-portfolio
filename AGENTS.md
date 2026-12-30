@@ -29,8 +29,12 @@ The portfolio is evolving in a **hybrid direction**: a premium, confident founda
 7. Consider a current-work/build-log section when there is meaningful, current material to show.
 
 ### Current implementation baseline
-- The hero focus panel covers AI/workflow automation, software/product engineering, and education/IT support. Do not describe unavailable Flutter projects as portfolio evidence.
-- Project discovery is a Client Component with live text search and filters for all work, active builds, live demos, and coursework. It displays stage labels, technologies, and only the available live/source links.
+- The homepage is a focused overview; dedicated routes exist for `/projects`, `/projects/[slug]`, `/capabilities`, `/about`, and `/contact`.
+- Project case studies are centrally described in `src/data/case-studies.ts` and statically generated through `generateStaticParams`. Keep the case-study slugs aligned with project IDs in `src/data/portfolio.ts`.
+- Project artwork is lightweight inline SVG/CSS in `src/components/ProjectArtwork.tsx`. Prefer purposeful vector/CSS visuals over large remote images when they communicate the project clearly; use optimized raster imagery only when it materially improves the story.
+- Project discovery remains a Client Component for search and filters. Keep other page content server-rendered by default.
+- Capability evidence is currently derived only from exact technology matches between skill categories and the project catalogue. Do not imply a project proves a skill when the catalogue does not support the link.
+- The build-process section is a methodology overview, not a claim that every listed project has completed all stages.
 - Project stage data belongs in the central `src/data/portfolio.ts` catalogue. Keep stage labels accurate when project status changes.
 
 ### Content integrity
