@@ -141,11 +141,11 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
-    id: "everyday-ai",
-    title: "Everyday AI",
+    id: "ipay-naija",
+    title: "iPay Naija",
     category: "Web Development",
     description:
-      "A mobile-first voice-friendly Nigerian task prototype for simulated airtime recharge, guided bank transfers, and local sales recording. It supports English and Nigerian Pidgin, browser speech, PWA installation, and offline use.",
+      "A mobile-first Nigerian digital product in development, exploring accessible everyday payment and utility experiences. The project is being built iteratively; features and integrations will be described as they are implemented and verified.",
     technologies: [
       "React",
       "TypeScript",
@@ -157,6 +157,23 @@ export const PROJECTS: ProjectItem[] = [
       "PWA",
     ],
     repoUrl: "https://github.com/Emmanuel-Esomojumi/everyday-ai",
+    context: "Independent Product · In Development",
+  },
+  {
+    id: "automotive-platform",
+    title: "Automotive Web Application",
+    category: "Web Development",
+    description:
+      "A responsive automotive dealership website and enquiry platform designed around vehicle discovery, vehicle-related enquiries, and service appointment requests. Backend integration, deployment, and launch verification remain in progress. This is an independent build awaiting client review; it is not presented as an approved client delivery.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+    ],
+    context: "Independent Build · In Progress",
   },
   {
     id: "tetris",
