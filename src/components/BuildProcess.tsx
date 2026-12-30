@@ -15,16 +15,16 @@ export function BuildProcess() {
     <section className="border-b border-slate-800/70 py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading index="02 / How I build" title="From problem to practical solution" subtitle="A deliberate approach to building useful technology: clear thinking first, thoughtful engineering throughout, and continuous improvement after release." />
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="relative grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {STEPS.map((step) => {
             const Icon = step.icon;
             return (
-              <div key={step.number} className="group rounded-xl border border-slate-800 bg-slate-900/40 p-5 transition-colors hover:border-sky-400/30 hover:bg-slate-900/70">
+              <div key={step.number} className="group relative overflow-hidden rounded-xl border border-slate-800 bg-gradient-to-br from-slate-900/80 to-slate-950/40 p-5 transition-all duration-300 hover:-translate-y-1 hover:border-sky-400/40 hover:shadow-lg hover:shadow-sky-950/20 motion-reduce:transform-none motion-reduce:transition-none">
                 <div className="flex items-center justify-between">
-                  <span className="font-mono text-xs tracking-widest text-sky-400">{step.number}</span>
-                  <Icon className="h-5 w-5 text-slate-500 transition-colors group-hover:text-sky-400" />
+                  <span className="font-mono text-xs tracking-widest text-sky-400">{step.number}<span className="ml-2 text-slate-600">/ 06</span></span>
+                  <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-700/80 bg-slate-800/70 transition-all duration-300 group-hover:border-sky-400/30 group-hover:bg-sky-400/10 motion-reduce:transition-none"><Icon className="h-5 w-5 text-slate-400 transition-colors group-hover:text-sky-300" /></span>
                 </div>
-                <h3 className="mt-5 text-base font-semibold text-slate-100">{step.title}</h3>
+                <h3 className="mt-5 text-base font-semibold text-slate-100 transition-colors group-hover:text-sky-100">{step.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate-400">{step.detail}</p>
               </div>
             );
