@@ -22,6 +22,8 @@ The portfolio is evolving in a **hybrid direction**: a premium, confident founda
 - Every interactive link and control—including footer links, contact cards, and error-page actions—must have a visible keyboard focus treatment.
 - Primary navigation must clearly identify the current page on desktop and mobile, expose `aria-current="page"` for the active destination, and treat project detail routes as part of the Projects section.
 - Prioritise clarity, trust, credible project evidence, and low-friction contact.
+- Contact must offer both a concise, accessible Formspree enquiry form and a direct WhatsApp alternative. Use the configured endpoint and international-format WhatsApp number; never expose credentials or invent contact details.
+- Form submissions should provide clear sending, success, and failure feedback, include labelled required fields and a spam honeypot, and remain compatible with static GitHub Pages deployment.
 
 ### Product priorities
 1. Improve the hero and first-impression narrative without exaggerating experience or outcomes.
