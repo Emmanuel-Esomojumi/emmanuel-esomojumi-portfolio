@@ -1,10 +1,8 @@
 import { Navbar } from "@/components/Navbar";
 import { Hero } from "@/components/Hero";
-import { About } from "@/components/About";
-import { Skills } from "@/components/Skills";
-import { Projects } from "@/components/Projects";
-import { Experience } from "@/components/Experience";
-import { Education } from "@/components/Education";
+import { FeaturedProjects } from "@/components/FeaturedProjects";
+import { CapabilitiesPreview } from "@/components/CapabilitiesPreview";
+import { BuildProcess } from "@/components/BuildProcess";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
 
@@ -12,13 +10,11 @@ export default function HomePage() {
   return (
     <>
       <Navbar />
-      <main aria-label="AI engineering portfolio">
+      <main aria-label="AI engineering and software development portfolio">
         <Hero />
-        <About />
-        <Skills />
-        <Projects />
-        <Experience />
-        <Education />
+        <FeaturedProjects />
+        <CapabilitiesPreview />
+        <BuildProcess />
         <Contact />
       </main>
       <Footer />
