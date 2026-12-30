@@ -1,0 +1,139 @@
+import { PROJECTS } from "./portfolio";
+
+export interface CaseStudy {
+  slug: string;
+  eyebrow: string;
+  summary: string;
+  role: string;
+  overview: string;
+  highlights: string[];
+  currentNotes: string[];
+  technologies: string[];
+}
+
+export const CASE_STUDIES: CaseStudy[] = [
+  {
+    slug: "ipay-naija",
+    eyebrow: "Independent product · In development",
+    summary:
+      "A mobile-first Nigerian digital product exploring accessible everyday payment and utility experiences.",
+    role: "Independent product design and development",
+    overview:
+      "iPay Naija is being developed around the idea that everyday digital services should feel approachable and straightforward. The product is being built iteratively, with its interface, application foundations, and integrations evolving as the work progresses.",
+    highlights: [
+      "Mobile-first product direction for Nigerian users.",
+      "A web application foundation built with a modern TypeScript stack.",
+      "Product scope and integrations are being developed incrementally.",
+    ],
+    currentNotes: [
+      "The product is still in development.",
+      "This portfolio entry does not claim that live payments, wallet funding, transfers, or airtime purchases are operational.",
+      "The source repository retains its historical name, everyday-ai.",
+    ],
+    technologies: ["React", "TypeScript", "Vite", "Fastify", "Prisma", "Supabase", "PostgreSQL", "PWA"],
+  },
+  {
+    slug: "automotive-platform",
+    eyebrow: "Independent build · In progress",
+    summary:
+      "A responsive automotive dealership website and enquiry platform centred on vehicle discovery and customer enquiries.",
+    role: "Independent design and development",
+    overview:
+      "This project explores a polished digital experience for an automotive business, bringing vehicle discovery and customer enquiry journeys into one responsive interface.",
+    highlights: [
+      "Responsive dealership website experience.",
+      "Vehicle discovery and vehicle-related enquiry journeys.",
+      "Service appointment request experience in the interface.",
+    ],
+    currentNotes: [
+      "Backend integration, deployment, and launch verification remain in progress.",
+      "This is an independent build awaiting client review, not an approved client delivery.",
+      "The project is not publicly attributed to Phederal Automobile at this stage.",
+    ],
+    technologies: ["React", "TypeScript", "Vite", "Node.js", "Express", "PostgreSQL"],
+  },
+  {
+    slug: "tetris",
+    eyebrow: "Browser game · Live demo",
+    summary:
+      "A retro-inspired browser Tetris game with keyboard and touch controls, scoring, sound, and locally saved high scores.",
+    role: "Independent game development",
+    overview:
+      "Retro Neon Tetris is a self-contained browser game that brings a familiar block-stacking experience into a neon-inspired interface. It focuses on responsive play, clear game feedback, and useful supporting game information.",
+    highlights: [
+      "Keyboard and touch controls.",
+      "Score tracking with hold-piece and next-piece previews.",
+      "Sound effects and locally saved high scores.",
+    ],
+    currentNotes: [
+      "The game is available as a browser demonstration.",
+      "High scores are stored locally in the player's browser.",
+    ],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Canvas", "Web Audio API"],
+  },
+  {
+    slug: "eko-chamber",
+    eyebrow: "BYU-Idaho coursework · Demo",
+    summary:
+      "A responsive chamber website concept with sample business profiles, Lagos discovery cards, and membership interface concepts.",
+    role: "Coursework project",
+    overview:
+      "Eko Chamber is a frontend coursework demonstration built around a local business directory concept. It uses sample information to explore discovery, presentation, and interaction patterns for a chamber website.",
+    highlights: [
+      "Responsive business directory presentation.",
+      "Sample Lagos discovery cards and business profiles.",
+      "Membership dialog and browser-based form preview.",
+    ],
+    currentNotes: [
+      "Business listings and event concepts are illustrative sample content.",
+      "The form preview does not submit real membership applications.",
+    ],
+    technologies: ["HTML5", "CSS3", "JavaScript", "JSON", "Open-Meteo", "sessionStorage"],
+  },
+  {
+    slug: "matchup",
+    eyebrow: "BYU-Idaho coursework · Demo",
+    summary:
+      "A frontend directory for discovering games, players, and competitions, with searchable listings and locally saved favourites.",
+    role: "Coursework project",
+    overview:
+      "MatchUp explores how a sports and gaming directory can help visitors browse and organise information through a responsive frontend experience.",
+    highlights: [
+      "Searchable game, player, and competition listings.",
+      "Locally saved favourite items.",
+      "Responsive frontend interface.",
+    ],
+    currentNotes: [
+      "This is a frontend demonstration, not a live gameplay platform.",
+      "It does not provide backend registrations.",
+    ],
+    technologies: ["HTML5", "CSS3", "JavaScript", "JSON", "Local Storage"],
+  },
+  {
+    slug: "makershelf",
+    eyebrow: "BYU-Idaho coursework · Demo",
+    summary:
+      "A responsive sample catalogue for robotics and technology products, with search, category filters, and browser-saved favourites.",
+    role: "Coursework project",
+    overview:
+      "MakerShelf is a sample catalogue experience for exploring product discovery and lightweight shopping-interface patterns in the browser.",
+    highlights: [
+      "Product search and category filtering.",
+      "Browser-saved favourites.",
+      "A one-time review preview interface.",
+    ],
+    currentNotes: [
+      "Product data is illustrative sample content.",
+      "There is no real store, checkout, or connected product API.",
+    ],
+    technologies: ["HTML5", "CSS3", "JavaScript", "JSON", "localStorage", "sessionStorage"],
+  },
+];
+
+export function getCaseStudy(slug: string) {
+  return CASE_STUDIES.find((study) => study.slug === slug);
+}
+
+export function getProjectForCaseStudy(slug: string) {
+  return PROJECTS.find((project) => project.id === slug);
+}
