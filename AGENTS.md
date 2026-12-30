@@ -7,3 +7,36 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Portfolio product direction
+
+The portfolio is evolving in a **hybrid direction**: a premium, confident foundation with futuristic interactions and selective creative moments. Preserve the existing colour scheme.
+
+### Experience principles
+- Make the experience intuitive, responsive, accessible, fast, and polished across mobile, tablet, and desktop.
+- Use motion and interaction to clarify hierarchy, provide feedback, and invite exploration—not as decoration or a barrier to content.
+- Respect reduced-motion preferences, keyboard navigation, visible focus, and semantic HTML.
+- Keep interactions purposeful and lightweight. Avoid heavy 3D, excessive animation, forced interaction, or dependencies without a clear user benefit.
+- Prioritise clarity, trust, credible project evidence, and low-friction contact.
+
+### Product priorities
+1. Improve the hero and first-impression narrative without exaggerating experience or outcomes.
+2. Turn project discovery into a strong interactive experience with clear categories, useful previews, and evidence-backed project details.
+3. Add project case studies that explain the problem, role, approach, technical decisions, and verifiable results.
+4. Connect capabilities to actual project evidence.
+5. Present the solution-building process in a clear, interactive way.
+6. Add useful navigation enhancements and a low-friction contact experience.
+7. Consider a current-work/build-log section when there is meaningful, current material to show.
+
+### Content integrity
+- Do not present a project as production-ready, deployed, or independently verifiable unless the available evidence supports that claim.
+- Do not invent clients, metrics, testimonials, outcomes, source repositories, or live demos.
+- Flutter projects are intentionally excluded from the public portfolio project catalogue because their source code is currently unavailable. Do not reintroduce them unless the source and project details are recovered and verified.
+- Keep project data centralised in `src/data/portfolio.ts`; keep presentation and interaction logic in the relevant components.
+
+### Engineering constraints
+- Retain the existing Next.js, React, TypeScript, Tailwind CSS, and Lucide stack unless a proposed addition provides a concrete benefit.
+- Prefer small, maintainable components and progressive enhancement.
+- Protect performance, static-export compatibility, mobile usability, and the existing GitHub Pages deployment.
+- Before changing Next.js code, inspect the installed version's local documentation as required by the generated rules above.
+- Run the available lint and production build checks after implementation when a runnable environment is available.
