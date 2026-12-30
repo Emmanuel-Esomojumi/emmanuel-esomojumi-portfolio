@@ -26,6 +26,7 @@ The existing colour scheme is retained. The goal is to make the portfolio feel i
 - Clear evidence of skills through real projects and detailed case studies.
 - Easy navigation and a straightforward path to contact.
 - No invented metrics, testimonials, clients, or project outcomes.
+- Project status must be visible and honest: in-progress work, coursework demonstrations, and completed projects must not be presented as equivalent.
 
 ### Planned evolution
 
@@ -45,17 +46,22 @@ These are product priorities, not a claim that the features have already been im
 
 ## Featured projects
 
-| Project | Overview | Live demo | Source |
+| Project | Overview | Status | Live demo / source |
 |---|---|---|---|
-| Everyday AI | Mobile-first Nigerian task prototype for simulated airtime recharge, guided bank transfers, and local sales recording. | — | [GitHub repository](https://github.com/Emmanuel-Esomojumi/everyday-ai) |
-| Retro Neon Tetris | Self-contained browser game with keyboard and touch controls, scoring, sound, and local high scores. | [Play Tetris](https://emmanuel-esomujumi.github.io/tetris/) | [GitHub repository](https://github.com/Emmanuel-Esomojumi/tetris) |
-| MatchUp | BYU-Idaho coursework frontend demo and directory for games, players, and competitions. Listings and favorites run in the browser; it has no live gameplay or backend registrations. | [Explore MatchUp](https://emmanuel-esomujumi.github.io/wdd231/project/) | [WDD231 repository](https://github.com/Emmanuel-Esomojumi/wdd231) |
-| Eko Chamber – Lagos Island | BYU-Idaho coursework frontend presenting a business directory and community information with local sample data. | [View Eko Chamber](https://emmanuel-esomujumi.github.io/wdd231/chamber/) | [WDD231 repository](https://github.com/Emmanuel-Esomojumi/wdd231) |
-| MakerShelf – Robotics & Tech Catalogue | Responsive sample catalogue with search, category filters, browser-saved favourites, and a review preview. | [View MakerShelf](https://emmanuel-esomujumi.github.io/wdd131/project/) | [WDD131 repository](https://github.com/Emmanuel-Esomujumi/wdd131) |
+| iPay Naija | Mobile-first Nigerian digital product exploring accessible everyday payment and utility experiences. Formerly called Everyday AI; the existing source repository retains its historical name. | In development | [GitHub repository](https://github.com/Emmanuel-Esomojumi/everyday-ai) |
+| Automotive Web Application | Responsive dealership website and enquiry platform designed around vehicle discovery, vehicle enquiries, and service appointment requests. Backend integration and launch verification remain in progress. It is an independent build awaiting client review, not an approved client delivery. | In progress | Not publicly linked |
+| Retro Neon Tetris | Self-contained browser game with keyboard and touch controls, scoring, sound, and local high scores. | Demonstration available | [Play Tetris](https://emmanuel-esomujumi.github.io/tetris/) · [GitHub repository](https://github.com/Emmanuel-Esomojumi/tetris) |
+| MatchUp | BYU-Idaho coursework frontend demo and directory for games, players, and competitions. Listings and favorites run in the browser; it has no live gameplay or backend registrations. | Coursework demo | [Explore MatchUp](https://emmanuel-esomujumi.github.io/wdd231/project/) · [WDD231 repository](https://github.com/Emmanuel-Esomojumi/wdd231) |
+| Eko Chamber – Lagos Island | BYU-Idaho coursework frontend presenting a business directory and community information with local sample data. | Coursework demo | [View Eko Chamber](https://emmanuel-esomujumi.github.io/wdd231/chamber/) · [WDD231 repository](https://github.com/Emmanuel-Esomojumi/wdd231) |
+| MakerShelf – Robotics & Tech Catalogue | Responsive sample catalogue with search, category filters, browser-saved favourites, and a review preview. | Coursework demo | [View MakerShelf](https://emmanuel-esomujumi.github.io/wdd131/project/) · [WDD131 repository](https://github.com/Emmanuel-Esomujumi/wdd131) |
 
 These entries describe the currently catalogued work and should be kept accurate as projects evolve. Coursework and frontend demonstrations must not be represented as production backend services.
 
-**Portfolio curation note:** Flutter projects are intentionally omitted from the public project catalogue because their source code is currently unavailable. This does not delete or alter any separate GitHub repositories.
+The automotive project is currently kept under its development repository name, `automobile-app`. Its public client-facing name and attribution should only be changed to **Phederal Automobile** after the business has reviewed and approved the work. The repository is private and is not linked from the public portfolio at this stage.
+
+**Portfolio curation note:** Flutter projects are intentionally omitted from the public project catalogue because their source code is currently unavailable. This does not delete or alter any separate GitHub repositories. Flutter and Dart remain in the skills list for now; listing a skill is distinct from claiming a project is available to showcase.
+
+**Testimonials:** No testimonials are published yet. Add them only after a real client has approved the project and provided feedback that can be shared.
 
 ## Tech stack
 
