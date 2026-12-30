@@ -13,6 +13,7 @@ import {
 import { IconGitHub } from "./SocialIcons";
 import { PROJECTS } from "@/data/portfolio";
 import { SectionHeading } from "./SectionHeading";
+import { ProjectArtwork } from "./ProjectArtwork";
 
 const FILTERS = ["All work", "Active builds", "Live demos", "Coursework"] as const;
 type ProjectFilter = (typeof FILTERS)[number];
@@ -65,7 +66,7 @@ export function Projects() {
     <section id="projects" className="border-b border-slate-800/70 py-16 sm:py-24">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
-          index="03 / Projects"
+          index="01 / Project library"
           title="Selected Work & Experiments"
           subtitle="Explore product builds, interactive demos, and coursework projects. Each item is labelled by its current stage so you can see what is live, what is being built, and what is a demonstration."
         />
@@ -142,28 +143,8 @@ export function Projects() {
                     : "border-slate-800 hover:border-slate-600"
                 }`}
               >
-                <div
-                  aria-hidden="true"
-                  className={`relative flex min-h-32 items-end justify-between overflow-hidden border-b border-slate-800/80 p-5 ${
-                    project.featured
-                      ? "bg-[radial-gradient(ellipse_at_75%_15%,rgba(56,189,248,0.2),transparent_55%),linear-gradient(135deg,rgba(15,23,42,0.9),rgba(8,47,73,0.45))] sm:min-h-40"
-                      : "bg-[radial-gradient(ellipse_at_80%_10%,rgba(56,189,248,0.1),transparent_55%),linear-gradient(135deg,rgba(15,23,42,0.8),rgba(15,23,42,0.35))]"
-                  }`}
-                >
-                  <div className="pointer-events-none absolute -right-8 -top-12 h-36 w-36 rounded-full border border-sky-300/10" />
-                  <div className="pointer-events-none absolute -right-1 -top-5 h-24 w-24 rounded-full border border-sky-300/10" />
-                  <div className="relative">
-                    <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-sky-300/80">
-                      {project.category}
-                    </p>
-                    <p className="mt-2 max-w-[18rem] text-lg font-semibold tracking-tight text-slate-100 sm:text-xl">
-                      {project.title}
-                    </p>
-                  </div>
-                  <span className="relative font-mono text-xs text-slate-500">
-                    {String(index + 1).padStart(2, "0")} / {String(filteredProjects.length).padStart(2, "0")}
-                  </span>
-                </div>
+
+                <ProjectArtwork projectId={project.id} compact />
 
                 <div className="flex flex-1 flex-col p-5 sm:p-6">
                   <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
