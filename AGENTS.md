@@ -17,6 +17,8 @@ The portfolio is evolving in a **hybrid direction**: a premium, confident founda
 - Use motion and interaction to clarify hierarchy, provide feedback, and invite exploration—not as decoration or a barrier to content.
 - Respect reduced-motion preferences, keyboard navigation, visible focus, and semantic HTML.
 - Keep interactions purposeful and lightweight. Avoid heavy 3D, excessive animation, forced interaction, or dependencies without a clear user benefit.
+- Project filters should communicate result counts, support combined search and stage filtering, and provide an obvious reset path. Search should include relevant category/context metadata.
+- Hover and focus feedback must remain subtle and respect `prefers-reduced-motion`.
 - Prioritise clarity, trust, credible project evidence, and low-friction contact.
 
 ### Product priorities
