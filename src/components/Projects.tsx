@@ -52,6 +52,8 @@ export function Projects() {
           project.description,
           project.context ?? "",
           project.stage,
+          project.category,
+          project.context ?? "",
           ...project.technologies,
         ]
           .join(" ")
@@ -73,7 +75,7 @@ export function Projects() {
 
         <div className="mb-8 space-y-4">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
-            <div className="flex flex-wrap gap-2" aria-label="Filter projects">
+            <div className="flex flex-wrap gap-2" role="group" aria-label="Filter projects">
               {FILTERS.map((filter) => {
                 const isActive = activeFilter === filter;
 
@@ -93,7 +95,10 @@ export function Projects() {
                     {filter === "Active builds" && <Code2 className="h-3.5 w-3.5" />}
                     {filter === "Live demos" && <ExternalLink className="h-3.5 w-3.5" />}
                     {filter === "Coursework" && <GraduationCap className="h-3.5 w-3.5" />}
-                    {filter}
+                    <span>{filter}</span>
+                    <span className={`rounded-full px-1.5 py-0.5 text-[10px] tabular-nums ${isActive ? "bg-slate-950/15 text-slate-950" : "bg-slate-800 text-slate-400"}`}>
+                      {PROJECTS.filter((project) => matchesFilter(project.stage, filter)).length}
+                    </span>
                   </button>
                 );
               })}
@@ -120,13 +125,16 @@ export function Projects() {
               Showing <span className="font-semibold text-slate-300">{filteredProjects.length}</span> of{" "}
               <span className="font-semibold text-slate-300">{PROJECTS.length}</span> projects
             </p>
-            {searchQuery && (
+            {(searchQuery || activeFilter !== "All work") && (
               <button
                 type="button"
-                onClick={() => setSearchQuery("")}
+                onClick={() => {
+                  setSearchQuery("");
+                  setActiveFilter("All work");
+                }}
                 className="rounded text-sky-400 transition-colors hover:text-sky-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
               >
-                Clear search
+                Reset search & filter
               </button>
             )}
           </div>
@@ -134,7 +142,7 @@ export function Projects() {
 
         {filteredProjects.length > 0 ? (
           <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3" aria-live="polite">
-            {filteredProjects.map((project, index) => (
+            {filteredProjects.map((project) => (
               <article
                 key={project.id}
                 className={`group relative flex min-w-0 flex-col overflow-hidden rounded-2xl border bg-slate-900/50 transition-all duration-300 hover:-translate-y-1 hover:bg-slate-900/80 hover:shadow-xl hover:shadow-black/20 ${
@@ -148,6 +156,7 @@ export function Projects() {
 
                 <div className="flex flex-1 flex-col p-5 sm:p-6">
                   <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
+                    <span className="font-mono text-[10px] uppercase tracking-[.16em] text-sky-300/70">{project.category}</span>
                     <span className={`inline-flex items-center rounded-full border px-2.5 py-1 text-[11px] font-medium ${stageStyles(project.stage)}`}>
                       {project.stage}
                     </span>
