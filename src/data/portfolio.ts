@@ -9,7 +9,7 @@ export interface SkillCategory {
   skills: SkillItem[];
 }
 
-export type ProjectCategory = "Web Development" | "Mobile Development";
+export type ProjectCategory = "Web Development";
 
 export interface ProjectItem {
   id: string;
@@ -165,7 +165,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "A self-contained browser Tetris game with keyboard and touch controls, scoring, hold and next-piece previews, sound effects, and locally saved high scores.",
     technologies: ["HTML5", "CSS3", "JavaScript", "Canvas", "Web Audio API"],
-    liveUrl: "https://emmanuel-esomojumi.github.io/tetris/",
+    liveUrl: "https://emmanuel-esomujumi.github.io/tetris/",
     repoUrl: "https://github.com/Emmanuel-Esomojumi/tetris",
   },
   {
@@ -175,7 +175,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "A responsive chamber website concept with sample business profiles, Lagos discovery cards, membership dialogs, and a one-time browser form preview. Listings and event concepts are illustrative; no real applications are submitted.",
     technologies: ["HTML5", "CSS3", "JavaScript", "JSON", "Open-Meteo", "sessionStorage"],
-    liveUrl: "https://emmanuel-esomojumi.github.io/wdd231/chamber/",
+    liveUrl: "https://emmanuel-esomujumi.github.io/wdd231/chamber/",
     repoUrl: "https://github.com/Emmanuel-Esomojumi/wdd231",
     context: "BYU-Idaho Coursework",
   },
@@ -186,8 +186,8 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "A frontend demo and directory for discovering games, players, and competitions, with searchable listings and locally saved favorites. It does not provide live browser gameplay or backend registrations.",
     technologies: ["HTML5", "CSS3", "JavaScript", "JSON", "Local Storage"],
-    liveUrl: "https://emmanuel-esomojumi.github.io/wdd231/project/",
-    repoUrl: "https://github.com/Emmanuel-Esomojumi/wdd231",
+    liveUrl: "https://emmanuel-esomujumi.github.io/wdd231/project/",
+    repoUrl: "https://github.com/Emmanuel-Esomujumi/wdd231",
     context: "BYU-Idaho Coursework",
   },
   {
@@ -197,36 +197,9 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "A responsive sample catalogue with product search, category filters, browser-saved favorites, and a one-time review preview. Product data is illustrative; there is no real store, checkout, or API key.",
     technologies: ["HTML5", "CSS3", "JavaScript", "JSON", "localStorage", "sessionStorage"],
-    liveUrl: "https://emmanuel-esomojumi.github.io/wdd131/project/",
-    repoUrl: "https://github.com/Emmanuel-Esomojumi/wdd131",
+    liveUrl: "https://emmanuel-esomujumi.github.io/wdd131/project/",
+    repoUrl: "https://github.com/Emmanuel-Esomujumi/wdd131",
     context: "BYU-Idaho Coursework",
-  },
-  {
-    id: "flutter-super-calculator",
-    title: "Flutter Super Calculator",
-    category: "Mobile Development",
-    description:
-      "A mobile calculator application developed with Flutter and Dart, featuring clean state handling and responsive mobile UI.",
-    technologies: ["Flutter", "Dart"],
-    context: "NIIT (Fortesoft) Project",
-  },
-  {
-    id: "notifier",
-    title: "Notifier",
-    category: "Mobile Development",
-    description:
-      "A Flutter mobile application project designed around timely user reminders and straightforward mobile interaction.",
-    technologies: ["Flutter", "Dart"],
-    context: "NIIT (Fortesoft) Project",
-  },
-  {
-    id: "location-finder",
-    title: "Location Finder",
-    category: "Mobile Development",
-    description:
-      "A Flutter mobile application project built to explore location-focused mobile interfaces and device-friendly navigation.",
-    technologies: ["Flutter", "Dart"],
-    context: "NIIT (Fortesoft) Project",
   },
 ];
 
