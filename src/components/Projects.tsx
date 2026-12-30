@@ -50,7 +50,6 @@ export function Projects() {
         [
           project.title,
           project.description,
-          project.context ?? "",
           project.stage,
           project.category,
           project.context ?? "",
