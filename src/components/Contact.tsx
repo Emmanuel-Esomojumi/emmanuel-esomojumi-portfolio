@@ -18,7 +18,7 @@ export function Contact() {
             href={PROFILE.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="group flex items-center gap-4 rounded-xl border border-slate-800 bg-slate-900/50 p-5 hover:border-blue-500/50 hover:bg-slate-900/80 transition-all"
+            className="group flex items-center gap-4 rounded-xl border border-slate-800 bg-slate-900/50 p-5 transition-all hover:border-blue-500/50 hover:bg-slate-900/80 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 focus-visible:ring-offset-[#090d16] motion-reduce:transition-none"
           >
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-blue-500/30 bg-blue-500/10 text-blue-400 group-hover:border-blue-500/60 group-hover:bg-blue-500/15 transition-colors">
               <IconLinkedIn className="h-5 w-5" />
@@ -38,7 +38,7 @@ export function Contact() {
             href={PROFILE.github}
             target="_blank"
             rel="noopener noreferrer"
-            className="group flex items-center gap-4 rounded-xl border border-slate-800 bg-slate-900/50 p-5 hover:border-slate-600 hover:bg-slate-900/80 transition-all"
+            className="group flex items-center gap-4 rounded-xl border border-slate-800 bg-slate-900/50 p-5 transition-all hover:border-slate-600 hover:bg-slate-900/80 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400 focus-visible:ring-offset-2 focus-visible:ring-offset-[#090d16] motion-reduce:transition-none"
           >
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-slate-700 bg-slate-800/50 text-slate-300 group-hover:border-slate-500 group-hover:bg-slate-800 transition-colors">
               <IconGitHub className="h-5 w-5" />
