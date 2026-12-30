@@ -32,7 +32,7 @@ export default async function ProjectCaseStudyPage({ params }: { params: Promise
   return (
     <>
       <Navbar />
-      <main className="pb-16">
+      <main id="main-content" className="pb-16">
         <div className="mx-auto max-w-5xl px-4 pt-8 sm:px-6 lg:px-8">
           <Link href="/projects" className="inline-flex items-center gap-2 text-sm text-slate-400 transition-colors hover:text-sky-300"><ArrowLeft className="h-4 w-4" /> All projects</Link>
           <div className="mt-8 overflow-hidden rounded-2xl border border-slate-800">
