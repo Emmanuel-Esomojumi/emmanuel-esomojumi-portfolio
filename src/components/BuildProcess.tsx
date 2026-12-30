@@ -1,4 +1,4 @@
-import { ArrowRight, Compass, DraftingCompass, Code2, TestTube2, Rocket, RefreshCw } from "lucide-react";
+import { ArrowRight, Compass, DraftingCompass, Code2, ShieldCheck, Rocket, RefreshCw } from "lucide-react";
 import { SectionHeading } from "./SectionHeading";
 
 const STEPS = [
