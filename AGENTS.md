@@ -28,6 +28,13 @@ The portfolio is evolving in a **hybrid direction**: a premium, confident founda
 6. Add useful navigation enhancements and a low-friction contact experience.
 7. Consider a current-work/build-log section when there is meaningful, current material to show.
 
+### Professional profile and credibility
+- Keep capabilities, professional experience, education, and credentials clearly separated. A skill listing is not proof of a shipped project.
+- Project evidence on the capabilities page must come from exact technology matches in the central project catalogue.
+- Distinguish current and previous roles; do not imply that coursework or independent projects were paid client work.
+- Distinguish an in-progress degree from completed certificates. Keep credential names aligned with verified education records.
+- Use clear, evidence-led descriptions and avoid unsupported claims about seniority, outcomes, or professional specialisation.
+
 ### Current implementation baseline
 - The homepage is a focused overview; dedicated routes exist for `/projects`, `/projects/[slug]`, `/capabilities`, `/about`, and `/contact`.
 - Project case studies are centrally described in `src/data/case-studies.ts` and statically generated through `generateStaticParams`. Keep the case-study slugs aligned with project IDs in `src/data/portfolio.ts`.
