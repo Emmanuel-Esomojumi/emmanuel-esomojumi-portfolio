@@ -1,4 +1,4 @@
-import { ArrowRight, MapPin, Code2, Smartphone, GraduationCap } from "lucide-react";
+import { ArrowRight, MapPin, Code2, Layers, GraduationCap } from "lucide-react";
 import { IconGitHub, IconLinkedIn } from "./SocialIcons";
 import { PROFILE, EDUCATION } from "@/data/portfolio";
 
@@ -103,12 +103,12 @@ export function Hero() {
 
                 <div className="flex items-start gap-3.5">
                   <div className="rounded-lg border border-slate-800 bg-slate-950/70 p-2 text-sky-400">
-                    <Smartphone className="h-4 w-4" />
+                    <Layers className="h-4 w-4" />
                   </div>
                   <div>
-                    <p className="text-sm font-medium text-slate-100">Mobile Applications</p>
+                    <p className="text-sm font-medium text-slate-100">Software &amp; Product Engineering</p>
                     <p className="text-xs text-slate-400 mt-0.5">
-                      Flutter &amp; Dart projects developed with NIIT (Fortesoft)
+                      Developing responsive web experiences, application interfaces, and API-connected software
                     </p>
                   </div>
                 </div>
