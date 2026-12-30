@@ -38,5 +38,6 @@ The portfolio is evolving in a **hybrid direction**: a premium, confident founda
 - Retain the existing Next.js, React, TypeScript, Tailwind CSS, and Lucide stack unless a proposed addition provides a concrete benefit.
 - Prefer small, maintainable components and progressive enhancement.
 - Protect performance, static-export compatibility, mobile usability, and the existing GitHub Pages deployment.
-- Before changing Next.js code, inspect the installed version's local documentation as required by the generated rules above.
-- Run the available lint and production build checks after implementation when a runnable environment is available.
+- Before changing Next.js, React component, routing, metadata, or framework configuration code, inspect the relevant guide in the installed version under `node_modules/next/dist/docs/` as required by the generated rules above. Do not substitute remembered APIs or generic online documentation for this version-specific check.
+- In a remote-only GitHub workflow, do not guess at the installed documentation. Request the relevant local guide from the project owner, or defer framework-dependent edits while continuing with content and documentation changes that do not alter framework behaviour.
+- Run the available lint and production build checks after implementation when a runnable environment is available; never report checks as passed unless they were actually run.
