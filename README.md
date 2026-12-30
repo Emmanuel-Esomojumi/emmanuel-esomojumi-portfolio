@@ -77,22 +77,32 @@ The automotive project is currently kept under its development repository name, 
 ```
 src/
 ├── app/
-│   ├── layout.tsx       # Root layout & metadata
-│   ├── page.tsx         # Home page (composes all sections)
-│   └── globals.css      # Global styles
+│   ├── page.tsx                 # Focused homepage
+│   ├── projects/page.tsx        # Searchable project library
+│   ├── projects/[slug]/page.tsx # Statically generated case studies
+│   ├── capabilities/page.tsx    # Skills and project evidence
+│   ├── about/page.tsx           # Background, experience, education
+│   ├── contact/page.tsx         # Contact destination
+│   ├── not-found.tsx            # Branded 404 page
+│   ├── layout.tsx               # Root layout and metadata
+│   └── globals.css              # Global styles and reduced-motion support
 ├── components/
 │   ├── Navbar.tsx
 │   ├── Hero.tsx
+│   ├── FeaturedProjects.tsx
+│   ├── ProjectArtwork.tsx       # Lightweight inline SVG/CSS artwork
+│   ├── CapabilitiesPreview.tsx
+│   ├── BuildProcess.tsx
+│   ├── Projects.tsx              # Search and stage filters
 │   ├── About.tsx
 │   ├── Skills.tsx
-│   ├── Projects.tsx
 │   ├── Experience.tsx
 │   ├── Education.tsx
 │   ├── Contact.tsx
-│   ├── Footer.tsx
-│   └── SectionHeading.tsx
+│   └── Footer.tsx
 └── data/
-    └── portfolio.ts     # Centralised portfolio content
+    ├── portfolio.ts             # Profile, skills, and project catalogue
+    └── case-studies.ts          # Evidence-led project detail content
 ```
 
 ## Running locally
