@@ -148,6 +148,20 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: "tendhome",
+    title: "TendHome",
+    category: "Web Development",
+    stage: "Live demo",
+    featured: true,
+    description:
+      "A responsive home-care planner for tracking recurring routines, due dates, and the small maintenance jobs that are easy to forget.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "Responsive Design"],
+    liveUrl:
+      "https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/tendhome/",
+    repoUrl: "https://github.com/Emmanuel-Esomojumi/tendhome",
+    context: "Independent Build",
+  },
+  {
     id: "shelfwise",
     title: "Shelfwise",
     category: "Web Development",

@@ -70,6 +70,25 @@ export function ProjectArtwork({ projectId, compact = false }: ProjectArtworkPro
     );
   }
 
+  if (projectId === "tendhome") {
+    const tendhomeHeightClass = compact ? "h-36 sm:h-40" : "h-48 sm:h-52";
+    return (
+      <div aria-hidden="true" className={`relative flex ${tendhomeHeightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_70%_25%,rgba(132,167,145,.2),transparent_55%),linear-gradient(135deg,#101d27,#1c302d)]`}>
+        <div className="absolute -right-8 -top-14 h-40 w-40 rounded-full border border-teal-100/10" />
+        <div className="absolute -right-1 -top-7 h-28 w-28 rounded-full border border-teal-100/10" />
+        <div className="relative w-[78%] max-w-md rounded-lg border border-[#dfe6dc] bg-[#f6f5ef] p-3.5 shadow-2xl shadow-black/30 sm:p-4">
+          <div className="flex items-center justify-between"><div className="flex items-center gap-1.5"><span className="grid h-5 w-5 place-items-center rounded-md bg-[#e1e9df]"><svg viewBox="0 0 20 20" className="h-3 w-3" fill="none"><path d="M3 9 10 3l7 6M5 8v8h10V8M8 16v-5h4v5" stroke="#628273" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg></span><span className="font-semibold text-[9px] tracking-tight text-[#365448]">TendHome</span></div><span className="font-mono text-[6px] tracking-[.12em] text-[#929b91]">HOME CARE BOARD</span></div>
+          <div className="mt-3 flex items-center justify-between border-b border-[#e2e6dd] pb-2"><div><span className="block text-[6px] font-semibold tracking-[.12em] text-[#929b91]">NEXT UP AROUND HOME</span><strong className="mt-1 block font-sans text-sm font-semibold tracking-tight text-[#37564a] sm:text-base">Wash the bedding</strong></div><span className="rounded-full bg-[#f3e8dd] px-2 py-1 text-[6px] text-[#b1785f]">2 days</span></div>
+          <div className="mt-2 grid grid-cols-3 gap-1.5">
+            {[["✳", "Plants", "weekly", "#e5eee1", "#648168"], ["◒", "Kettle", "monthly", "#f2eadc", "#a98160"], ["⌂", "Fridge", "monthly", "#e7edf0", "#68838a"]].map(([icon, name, repeat, bg, color]) => <div key={name} className="flex items-center gap-1 rounded border border-[#e5e8df] bg-white px-1.5 py-1.5"><span className="grid h-5 w-5 place-items-center rounded-md text-[8px]" style={{ background: bg, color }}>{icon}</span><span className="min-w-0"><b className="block truncate text-[6px] font-medium text-[#52685a]">{name}</b><small className="mt-0.5 block text-[5px] text-[#a0a69e]">{repeat}</small></span></div>)}
+          </div>
+          <div className="mt-2 flex items-center gap-1.5 rounded bg-[#e8ede5] px-2 py-1.5"><span className="grid h-4 w-4 place-items-center rounded-full bg-[#789579] text-[7px] text-white">✓</span><span className="text-[6px] text-[#738275]">Small routines, all in one place.</span></div>
+        </div>
+        <span className="absolute bottom-3 left-4 font-mono text-[8px] uppercase tracking-[.22em] text-teal-100/70 sm:bottom-4 sm:left-5 sm:text-[10px]">Everyday care / 06</span>
+      </div>
+    );
+  }
+
   if (projectId === "shelfwise") {
     const shelfwiseHeightClass = compact ? "h-36 sm:h-40" : "h-48 sm:h-52";
     return (
