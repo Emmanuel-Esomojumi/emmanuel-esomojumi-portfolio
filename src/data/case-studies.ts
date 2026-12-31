@@ -37,13 +37,13 @@ export const CASE_STUDIES: CaseStudy[] = [
     slug: "tendhome",
     eyebrow: "Independent product · Live demo",
     summary:
-      "A home-care planner for keeping small maintenance jobs and repeating household routines in one place.",
+      "A room-by-room home rhythm board for the recurring jobs that keep a home feeling looked after.",
     role: "Independent product design and development",
     overview:
-      "Everyday home care involves small jobs that recur at different intervals and are easy to forget. TendHome provides a simple routine board with due dates, room labels, a weekly view, and a record of recently completed work. Repeating tasks move to their next due date when marked done, so the board stays useful over time.",
+      "Home care is a handful of little jobs that repeat at different intervals. TendHome gives those jobs a visible room, due date, and repeat rhythm, with a quick view of what's next and a record of work already done. Finishing a recurring job advances its next date, keeping the board useful over time.",
     highlights: [
       "Add one-time or recurring routines and organise them by room.",
-      "See the next task and filter active, due-soon, and completed routines.",
+      "See the next task and filter active, due-soon, and completed routines in a readable house board.",
       "Mark recurring work done to schedule its next date automatically.",
       "Review a small completion history and the current month’s activity.",
     ],

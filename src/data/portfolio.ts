@@ -168,7 +168,7 @@ export const PROJECTS: ProjectItem[] = [
     stage: "Live demo",
     featured: true,
     description:
-      "A responsive home-care planner for tracking recurring routines, due dates, and the small maintenance jobs that are easy to forget.",
+      "A room-by-room home rhythm planner that turns repeating care into clear, due-dated work and keeps the little wins visible.",
     technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "Responsive Design"],
     liveUrl:
       "https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/tendhome/",
