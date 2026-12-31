@@ -73,10 +73,10 @@ export function ProjectArtwork({ projectId, compact = false }: ProjectArtworkPro
   if (projectId === "keeptabs") {
     const keeptabsHeightClass = compact ? "h-36 sm:h-40" : "h-48 sm:h-52";
     return (
-      <div aria-hidden="true" className={`relative flex ${keeptabsHeightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_72%_22%,rgba(201,164,109,.2),transparent_56%),linear-gradient(135deg,#111b23,#23323a)]`}>
+      <div aria-hidden="true" className={`relative flex ${keeptabsHeightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_72%_22%,rgba(222,171,91,.28),transparent_56%),linear-gradient(135deg,#34202c,#743a50)]`}>
         <div className="absolute -right-10 -top-16 h-44 w-44 rounded-full border border-amber-100/10" />
         <div className="absolute -right-1 -top-7 h-28 w-28 rounded-full border border-amber-100/10" />
-        <div className="relative w-[78%] max-w-md rounded-lg border border-[#e6e1d7] bg-[#f5f2ea] p-3.5 shadow-2xl shadow-black/30 sm:p-4">
+        <div className="relative w-[78%] max-w-md rounded-lg border border-[#ead8d2] bg-[#fff5e8] p-3.5 shadow-2xl shadow-black/30 sm:p-4">
           <div className="flex items-center justify-between"><div className="flex items-center gap-1.5"><span className="grid h-5 w-5 place-items-center rounded-md bg-[#e5e7e1]"><span className="h-2.5 w-2.5 rounded-sm border border-[#73858a]" /></span><span className="text-[9px] font-bold tracking-tight text-[#42565a]">keeptabs</span></div><span className="font-mono text-[6px] tracking-[.12em] text-[#96968b]">THE SHARING LEDGER</span></div>
           <div className="mt-3 flex items-end justify-between border-b border-[#e3e0d6] pb-2"><div><span className="block text-[6px] font-semibold tracking-[.12em] text-[#97968b]">COMING BACK SOON</span><strong className="mt-1 block font-serif text-xl font-medium text-[#40575d] sm:text-2xl">A few good things</strong></div><span className="mb-1 rounded-full bg-[#f4e8dc] px-2 py-1 text-[6px] text-[#a8755d]">2 due</span></div>
           <div className="mt-2 space-y-1.5">

@@ -16,15 +16,16 @@ export const CASE_STUDIES: CaseStudy[] = [
     slug: "keeptabs",
     eyebrow: "Independent product · Live demo",
     summary:
-      "A personal ledger for keeping track of everyday items you lend or borrow and when they are expected back.",
+      "A personal sharing ledger for the ordinary objects travelling between friends and family.",
     role: "Independent product design and development",
     overview:
-      "Books, tools, and other useful items often move between people without leaving a record. KeepTabs gives each item a simple entry with a person, lending direction, optional due date, and note. A due-soon view and returned history help people keep track without a separate spreadsheet or a cloud account.",
+      "Books, tools, and favourite kitchen things move between people all the time, but the details can slip away. KeepTabs records the item, the person, which way it travelled, an optional return date, and a personal note. A friendly due-soon view and returned shelf help people remember the hand-off without a spreadsheet or cloud account.",
     highlights: [
       "Record items you lend and items you borrow in the same ledger.",
       "Add a person, category, optional due date, and short note.",
       "Review upcoming and overdue items, then mark an item returned.",
       "Search the ledger and browse a return history.",
+      "See each record from the clear perspective of 'I lent' or 'I borrowed'.",
     ],
     currentNotes: [
       "Records stay in local storage in the current browser.",

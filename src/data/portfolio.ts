@@ -154,7 +154,7 @@ export const PROJECTS: ProjectItem[] = [
     stage: "Live demo",
     featured: true,
     description:
-      "A private lending ledger for remembering everyday items that are out with someone or borrowed from them, with optional due dates and return history.",
+      "A plum-and-brass personal ledger for ordinary things shared between people: what moved, who has it, and when it came home.",
     technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "Responsive Design"],
     liveUrl:
       "https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/keeptabs/",

@@ -57,7 +57,7 @@ The existing colour scheme is retained. The goal is to make the portfolio feel i
 
 | Project | Overview | Status | Live demo / source |
 |---|---|---|---|
-| KeepTabs | Private ledger for items lent or borrowed, with optional due dates, upcoming and overdue views, and return history. | Live demo | [Open KeepTabs](https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/keeptabs/) · [GitHub repository](https://github.com/Emmanuel-Esomojumi/keeptabs) |
+| KeepTabs | Plum-and-brass sharing ledger for tracking who has an item, when it is due, and when it comes home. | Live demo | [Open KeepTabs](https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/keeptabs/) · [GitHub repository](https://github.com/Emmanuel-Esomojumi/keeptabs) |
 | TendHome | Room-by-room home rhythm planner for recurring care, due dates, and a record of work already done. | Live demo | [Open TendHome](https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/tendhome/) · [GitHub repository](https://github.com/Emmanuel-Esomojumi/tendhome) |
 | Shelfwise | Produce-market inspired pantry companion with a use-next shelf, category filters, and a shopping checklist. | Live demo | [Open Shelfwise](https://emmanuel-esomujumi.github.io/emmanuel-esomujumi-portfolio/shelfwise/) · [GitHub repository](https://github.com/Emmanuel-Esomojumi/shelfwise) |
 | SmallChange | Four-view everyday money map with a naira plan, editable ledger, category patterns, CSV export, and local backup/restore. | Live demo | [Open SmallChange](https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/smallchange/) · [GitHub repository](https://github.com/Emmanuel-Esomojumi/smallchange) |
