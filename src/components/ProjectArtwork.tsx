@@ -111,9 +111,9 @@ export function ProjectArtwork({ projectId, compact = false }: ProjectArtworkPro
   if (projectId === "shelfwise") {
     const shelfwiseHeightClass = compact ? "h-36 sm:h-40" : "h-48 sm:h-52";
     return (
-      <div aria-hidden="true" className={`relative flex ${shelfwiseHeightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_70%_30%,rgba(212,170,105,.2),transparent_55%),linear-gradient(135deg,#1b2520,#273426)]`}>
+      <div aria-hidden="true" className={`relative flex ${shelfwiseHeightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_72%_24%,rgba(245,186,66,.34),transparent_45%),linear-gradient(135deg,#512f22,#a3422d)]`}>
         <div className="absolute -left-16 -top-20 h-52 w-52 rounded-full border border-amber-100/10" />
-        <div className="relative w-[78%] max-w-md rounded-lg border border-[#e5dfcb] bg-[#f6f3e9] p-3.5 shadow-2xl shadow-black/30 sm:p-4">
+        <div className="relative w-[78%] max-w-md rounded-lg border border-[#ead8b9] bg-[#fff5df] p-3.5 shadow-2xl shadow-black/30 sm:p-4">
           <div className="flex items-center justify-between"><div className="flex items-center gap-1.5"><span className="grid h-5 w-5 place-items-center rounded-full bg-[#e3e8d6] font-serif text-[12px] text-[#68805d]">s</span><span className="font-serif text-[10px] text-[#465a42]">Shelfwise</span></div><span className="font-mono text-[6px] tracking-[.12em] text-[#929385]">YOUR PANTRY</span></div>
           <div className="mt-3 flex items-end justify-between border-b border-[#e1dece] pb-2"><div><span className="block text-[6px] font-semibold tracking-[.12em] text-[#929385]">USE THESE NEXT</span><strong className="mt-1 block font-serif text-xl font-medium text-[#415640] sm:text-2xl">3 little things</strong></div><span className="mb-1 rounded-full bg-[#f3e8d9] px-2 py-1 text-[6px] text-[#a36f52]">soon</span></div>
           <div className="mt-2 grid grid-cols-3 gap-1.5">

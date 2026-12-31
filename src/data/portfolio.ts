@@ -182,7 +182,7 @@ export const PROJECTS: ProjectItem[] = [
     stage: "Live demo",
     featured: true,
     description:
-      "A calm pantry organizer for keeping track of what is at home, what is best used soon, and what belongs on the next shopping list.",
+      "A produce-market inspired pantry companion that shows what is at home, what to use first, and what belongs on the next shop—all in one readable, locally saved workspace.",
     technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "Responsive Design"],
     liveUrl:
       "https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/shelfwise/",
