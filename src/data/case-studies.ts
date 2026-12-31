@@ -13,6 +13,27 @@ export interface CaseStudy {
 
 export const CASE_STUDIES: CaseStudy[] = [
   {
+    slug: "keeptabs",
+    eyebrow: "Independent product · Live demo",
+    summary:
+      "A personal ledger for keeping track of everyday items you lend or borrow and when they are expected back.",
+    role: "Independent product design and development",
+    overview:
+      "Books, tools, and other useful items often move between people without leaving a record. KeepTabs gives each item a simple entry with a person, lending direction, optional due date, and note. A due-soon view and returned history help people keep track without a separate spreadsheet or a cloud account.",
+    highlights: [
+      "Record items you lend and items you borrow in the same ledger.",
+      "Add a person, category, optional due date, and short note.",
+      "Review upcoming and overdue items, then mark an item returned.",
+      "Search the ledger and browse a return history.",
+    ],
+    currentNotes: [
+      "Records stay in local storage in the current browser.",
+      "The app does not send reminders or sync across devices.",
+      "Sample records appear on a first visit to demonstrate both lending directions.",
+    ],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "Responsive Design"],
+  },
+  {
     slug: "tendhome",
     eyebrow: "Independent product · Live demo",
     summary:

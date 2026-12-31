@@ -70,6 +70,25 @@ export function ProjectArtwork({ projectId, compact = false }: ProjectArtworkPro
     );
   }
 
+  if (projectId === "keeptabs") {
+    const keeptabsHeightClass = compact ? "h-36 sm:h-40" : "h-48 sm:h-52";
+    return (
+      <div aria-hidden="true" className={`relative flex ${keeptabsHeightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_72%_22%,rgba(201,164,109,.2),transparent_56%),linear-gradient(135deg,#111b23,#23323a)]`}>
+        <div className="absolute -right-10 -top-16 h-44 w-44 rounded-full border border-amber-100/10" />
+        <div className="absolute -right-1 -top-7 h-28 w-28 rounded-full border border-amber-100/10" />
+        <div className="relative w-[78%] max-w-md rounded-lg border border-[#e6e1d7] bg-[#f5f2ea] p-3.5 shadow-2xl shadow-black/30 sm:p-4">
+          <div className="flex items-center justify-between"><div className="flex items-center gap-1.5"><span className="grid h-5 w-5 place-items-center rounded-md bg-[#e5e7e1]"><span className="h-2.5 w-2.5 rounded-sm border border-[#73858a]" /></span><span className="text-[9px] font-bold tracking-tight text-[#42565a]">keeptabs</span></div><span className="font-mono text-[6px] tracking-[.12em] text-[#96968b]">THE SHARING LEDGER</span></div>
+          <div className="mt-3 flex items-end justify-between border-b border-[#e3e0d6] pb-2"><div><span className="block text-[6px] font-semibold tracking-[.12em] text-[#97968b]">COMING BACK SOON</span><strong className="mt-1 block font-serif text-xl font-medium text-[#40575d] sm:text-2xl">A few good things</strong></div><span className="mb-1 rounded-full bg-[#f4e8dc] px-2 py-1 text-[6px] text-[#a8755d]">2 due</span></div>
+          <div className="mt-2 space-y-1.5">
+            {[["▤", "The Wild Robot", "With Ada", "#e5ebea", "#627e80"], ["⌁", "Cordless drill", "With Kelechi", "#f2e7dc", "#ab785e"]].map(([icon, item, person, bg, color]) => <div key={item} className="flex items-center gap-1.5 rounded border border-[#e6e4dc] bg-white px-1.5 py-1"><span className="grid h-5 w-5 place-items-center rounded-md text-[8px]" style={{ background: bg, color }}>{icon}</span><span className="min-w-0 flex-1"><b className="block truncate text-[7px] font-medium text-[#53676a]">{item}</b><small className="mt-0.5 block text-[5px] text-[#a1a096]">{person}</small></span><span className="rounded-full bg-[#f5e9df] px-1.5 py-1 text-[5px] text-[#aa765f]">soon</span></div>)}
+          </div>
+          <div className="mt-2 flex items-center gap-1.5 rounded bg-[#e8ece8] px-2 py-1.5"><span className="grid h-4 w-4 place-items-center rounded-full bg-[#6c8988] text-[7px] text-white">↗</span><span className="text-[6px] text-[#72807d]">Lend a little. Keep a note.</span></div>
+        </div>
+        <span className="absolute bottom-3 left-4 font-mono text-[8px] uppercase tracking-[.22em] text-amber-100/70 sm:bottom-4 sm:left-5 sm:text-[10px]">Everyday sharing / 07</span>
+      </div>
+    );
+  }
+
   if (projectId === "tendhome") {
     const tendhomeHeightClass = compact ? "h-36 sm:h-40" : "h-48 sm:h-52";
     return (

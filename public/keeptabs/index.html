@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="description" content="KeepTabs helps you remember the everyday things you lend and borrow, with due dates and a simple return history.">
+  <title>KeepTabs — remember the little things you share</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar"><a href="#home" class="brand"><span class="brand-icon"><i></i><i></i><i></i></span><span>keeptabs<small>THE THINGS WE SHARE</small></span></a><nav aria-label="Main navigation"><a class="active" href="#items">Out & about</a><a href="#returned">Returned</a></nav><div class="top-actions"><span class="privacy"><i></i> Private on this device</span><button id="add-record-top" class="add-button"><span>＋</span> Add an item</button></div><button id="mobile-add" class="mobile-add" aria-label="Add a borrowed item">＋</button></header>
+
+    <section id="home" class="hero"><div class="hero-copy"><p class="eyebrow"><i></i> FOR THE LITTLE THINGS WE SHARE</p><h1>Good things get<br>passed <em>around.</em></h1><p class="hero-description">A simple place to remember what’s with whom, and when it’s coming home.</p><div class="hero-foot"><span><i></i> YOUR PERSONAL LOAN LEDGER</span><span id="date-label">TODAY</span></div></div><div class="hero-art" aria-hidden="true"><div class="art-glow"></div><div class="book book-back"><span>GARDEN<br>NOTES</span></div><div class="book book-middle"><span>THE<br>GOOD<br>COOK</span></div><div class="book book-front"><span>little<br>things<br>matter</span><i></i></div><div class="art-leaf leaf-left">✳</div><div class="art-leaf leaf-right">✦</div><div class="hero-art-caption">LEND A LITTLE. KEEP A NOTE.</div></div></section>
+
+    <section class="stats" aria-label="Loan summary"><article class="stat-card"><span class="stat-icon out-icon">↗</span><div><span class="stat-label">OUT WITH SOMEONE</span><b id="out-count">0</b><small>items not back yet</small></div><span class="stat-number">01</span></article><article class="stat-card"><span class="stat-icon due-icon">◷</span><div><span class="stat-label">DUE SOON</span><b id="due-count">0</b><small>worth a little follow-up</small></div><span class="stat-number">02</span></article><article class="stat-card"><span class="stat-icon returned-icon">✓</span><div><span class="stat-label">BACK THIS MONTH</span><b id="back-count">0</b><small>items safely returned</small></div><span class="stat-number">03</span></article></section>
+
+    <section class="heads-up"><div class="heads-copy"><p class="eyebrow"><i></i> A LITTLE REMINDER</p><h2>Coming back soon</h2><p>A friendly nudge for what’s due next.</p></div><div id="due-preview" class="due-preview"></div><div id="due-empty" class="due-empty" hidden><span>✳</span><b>Nothing due right away.</b><small>We’ll keep the list here when you need it.</small></div></section>
+
+    <section id="items" class="records"><div class="records-heading"><div><p class="eyebrow"><i></i> THE SHARING LEDGER</p><h2>Out & about</h2></div><button id="add-record-main" class="link-action">Add an item <span>↗</span></button></div><div class="record-tools"><div class="views" role="group" aria-label="Filter items"><button class="view active" data-view="all">Everything <span id="all-count">0</span></button><button class="view" data-view="lent">I lent</button><button class="view" data-view="borrowed">I borrowed</button><button class="view" data-view="returned">Returned</button></div><label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="Find an item" aria-label="Search items"></label></div><div id="record-list" class="record-list"></div><div id="record-empty" class="record-empty" hidden><span>⌕</span><b>Nothing in this view just yet.</b><small>Add an item to start a little record.</small></div></section>
+
+    <footer><span>KEEPTABS <i>·</i> THE THINGS WE SHARE</span><span>No reminders sent. Your notes stay here.</span></footer>
+  </main>
+
+  <dialog id="record-dialog" class="modal"><form id="record-form" method="dialog"><div class="modal-heading"><div><p class="eyebrow"><i></i> ADD TO YOUR LEDGER</p><h2>Keep a little note</h2></div><button type="button" class="modal-close" data-close aria-label="Close">×</button></div><label for="record-item">What’s the item?</label><input id="record-item" name="item" class="field" maxlength="64" placeholder="e.g. Camping lantern" required autocomplete="off"><div class="form-row"><div><label for="record-person">Who has it?</label><input id="record-person" name="person" class="field" maxlength="48" placeholder="A name" required autocomplete="off"></div><div><label for="record-direction">The story</label><select id="record-direction" name="direction" class="field"><option value="lent">I lent it</option><option value="borrowed">I borrowed it</option></select></div></div><div class="form-row"><div><label for="record-category">Kind of thing</label><select id="record-category" name="category" class="field"><option>Books</option><option>Tools</option><option>Kitchen</option><option>Tech</option><option>Outdoors</option><option>Other</option></select></div><div><label for="record-due">Bring it back by <small>(optional)</small></label><input id="record-due" name="due" type="date" class="field"></div></div><label for="record-note">A note <small>(optional)</small></label><input id="record-note" name="note" class="field" maxlength="100" placeholder="A detail worth remembering"><div class="modal-actions"><button type="button" class="button cancel" data-close>Cancel</button><button type="submit" class="button save">Save to KeepTabs <span>↗</span></button></div><p class="privacy-note">Names and notes stay in local browser storage.</p></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

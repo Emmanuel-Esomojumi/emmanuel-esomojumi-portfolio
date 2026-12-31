@@ -148,6 +148,20 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: "keeptabs",
+    title: "KeepTabs",
+    category: "Web Development",
+    stage: "Live demo",
+    featured: true,
+    description:
+      "A private lending ledger for remembering everyday items that are out with someone or borrowed from them, with optional due dates and return history.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "Responsive Design"],
+    liveUrl:
+      "https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/keeptabs/",
+    repoUrl: "https://github.com/Emmanuel-Esomojumi/keeptabs",
+    context: "Independent Build",
+  },
+  {
     id: "tendhome",
     title: "TendHome",
     category: "Web Development",
