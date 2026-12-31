@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f5f0">
+  <meta name="description" content="SmallChange makes everyday spending easier to understand. Track expenses and your monthly budget privately in your browser.">
+  <title>SmallChange — money, in plain sight</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="SmallChange home"><span class="brand-icon">s</span><span>smallchange<span class="brand-dot">.</span><small>YOUR MONEY, MADE CLEAR</small></span></a>
+      <p class="nav-label">WORKSPACE</p>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-item active" href="#overview"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="8" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="15" width="7" height="6" rx="1.5"/></svg>Overview</a>
+        <a class="nav-item" href="#transactions"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/><circle cx="19" cy="17" r="2"/></svg>Transactions</a>
+      </nav>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-tip"><div class="tip-spark">✳</div><p class="tip-title">A little clarity goes a long way.</p><p class="tip-copy">Small steps make your money easier to understand.</p><span class="tip-lines"><i></i><i></i><i></i></span></div>
+      <div class="side-profile"><div class="avatar">SC</div><div><b>My workspace</b><small>Private on this device</small></div><span class="privacy-mark" title="Data stays in your browser">●</span></div>
+    </aside>
+
+    <main id="overview" class="main">
+      <header class="topbar"><div class="mobile-brand"><span class="brand-icon">s</span>smallchange<span class="brand-dot">.</span></div><div class="topbar-right"><span class="privacy-pill"><span>●</span> Saved on this device</span><button id="export-btn" class="button button-quiet export-top" type="button"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>Export</button><button class="avatar top-avatar" type="button" aria-label="Workspace settings" id="open-settings">SC</button></div></header>
+
+      <section class="welcome"><div><div class="date-line"><span class="date-dot"></span><span id="today-label">YOUR MONEY OVERVIEW</span></div><h1>Money, in <em>plain sight.</em></h1><p class="welcome-copy">A clearer picture starts with the little things.</p></div><button id="add-expense" class="button button-primary"><span class="plus">+</span> Add an expense</button></section>
+
+      <section class="metrics" aria-label="Monthly overview">
+        <article class="metric-card budget-metric"><div class="metric-top"><span class="metric-label">MONTHLY BUDGET</span><span class="metric-icon budget-icon">↗</span></div><div id="budget-value" class="metric-value">₦180,000</div><div class="metric-bottom"><span class="metric-note">Your monthly spending plan</span><button id="edit-budget" class="text-action">Edit budget <span>↗</span></button></div></article>
+        <article class="metric-card spent-metric"><div class="metric-top"><span class="metric-label">SPENT THIS MONTH</span><span class="metric-icon spent-icon">↘</span></div><div id="spent-value" class="metric-value">₦0</div><div class="metric-bottom"><span id="spent-caption" class="metric-note">Across 0 transactions</span><span id="spent-change" class="change-pill">THIS MONTH</span></div></article>
+        <article class="metric-card left-metric"><div class="metric-top"><span class="metric-label">AVAILABLE TO SPEND</span><span class="metric-icon left-icon">◌</span></div><div id="available-value" class="metric-value">₦0</div><div class="metric-bottom"><span class="metric-note">Budget minus this month’s spend</span><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></article>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="panel budget-panel"><div class="panel-heading"><div><span class="section-kicker">THE BIG PICTURE</span><h2>Your monthly plan</h2></div><button id="budget-menu" class="more-button" type="button" aria-label="Edit monthly budget">···</button></div><div class="budget-content"><div class="budget-ring-wrap"><div id="budget-ring" class="budget-ring"><div class="ring-center"><span>YOU’VE USED</span><b id="budget-percent">0%</b><small>of your plan</small></div></div></div><div class="budget-details"><div class="detail-row"><span class="detail-label"><i class="legend-dot dot-spent"></i>Spent so far</span><b id="detail-spent">₦0</b></div><div class="detail-row"><span class="detail-label"><i class="legend-dot dot-remaining"></i>Still available</span><b id="detail-remaining">₦0</b></div><div class="budget-divider"></div><p id="budget-message" class="budget-message">Your month is ready for a fresh start.</p><button id="budget-edit-bottom" class="button button-outline">Adjust monthly budget <span>↗</span></button></div></div><div class="budget-foot"><span><i class="foot-dot"></i> Track as you go</span><span id="period-label">THIS MONTH</span></div></article>
+
+        <article class="panel trend-panel"><div class="panel-heading"><div><span class="section-kicker">YOUR RHYTHM</span><h2>Spending through the week</h2></div><span class="week-badge"><i></i> LAST 7 DAYS</span></div><div class="chart-summary"><b id="week-total">₦0</b><span>spent in the last 7 days</span></div><div id="weekly-chart" class="weekly-chart" role="img" aria-label="Spending in the last seven days"></div><div class="chart-foot"><span><i class="chart-legend"></i>Daily spending</span><span>NGN · ₦</span></div></article>
+
+        <article class="panel category-panel"><div class="panel-heading"><div><span class="section-kicker">WHERE IT GOES</span><h2>Spending mix</h2></div><span class="period-small">THIS MONTH</span></div><div class="category-content"><div id="category-donut" class="category-donut"><div class="donut-center"><span>TOTAL</span><b id="category-total">₦0</b></div></div><div id="category-legend" class="category-legend"></div></div><p id="category-empty" class="empty-note" hidden>Add a few expenses to see your spending mix.</p></article>
+
+        <article id="transactions" class="panel transactions-panel"><div class="panel-heading transaction-heading"><div><span class="section-kicker">THE LITTLE THINGS</span><h2>Recent transactions</h2></div><div class="transaction-tools"><label class="search-box"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="Find something" aria-label="Search transactions"></label><select id="category-filter" aria-label="Filter by category"><option value="all">All categories</option><option>Food & drink</option><option>Transport</option><option>Shopping</option><option>Bills</option><option>Health</option><option>Other</option></select></div></div><div class="transaction-table-wrap"><table class="transaction-table"><thead><tr><th>DESCRIPTION</th><th>CATEGORY</th><th>DATE</th><th class="amount-head">AMOUNT</th><th><span class="sr-only">Actions</span></th></tr></thead><tbody id="transaction-list"></tbody></table><div id="transactions-empty" class="transactions-empty" hidden><span>⌕</span><b>No expenses found</b><small>Try a different search, or add an expense.</small></div></div><div class="table-footer"><span id="transaction-count">Showing 0 transactions</span><button id="clear-filters" class="text-action" type="button">Clear filters</button></div></article>
+      </section>
+      <footer class="app-footer"><span>SMALLCHANGE <i>·</i> A SMALLER STEP TOWARD CLARITY</span><span>Your data stays yours, on this device.</span></footer>
+    </main>
+  </div>
+
+  <dialog id="expense-dialog" class="modal"><form id="expense-form" method="dialog"><div class="modal-head"><div><span class="section-kicker">ADD TO YOUR PICTURE</span><h2>New expense</h2></div><button class="modal-close" type="button" data-close aria-label="Close">×</button></div><label class="field-label" for="expense-name">What was it for?</label><input id="expense-name" name="name" class="field-input" maxlength="60" placeholder="e.g. Lunch with a friend" required autocomplete="off"><div class="field-row"><div><label class="field-label" for="expense-amount">Amount</label><div class="amount-input"><span>₦</span><input id="expense-amount" name="amount" type="number" min="1" max="2000000000" step="1" placeholder="0" required inputmode="numeric"></div></div><div><label class="field-label" for="expense-category">Category</label><select id="expense-category" name="category" class="field-input"><option>Food & drink</option><option>Transport</option><option>Shopping</option><option>Bills</option><option>Health</option><option>Other</option></select></div></div><label class="field-label" for="expense-date">Date</label><input id="expense-date" name="date" type="date" class="field-input" required><div class="modal-actions"><button class="button button-outline" type="button" data-close>Cancel</button><button class="button button-primary" type="submit">Save expense <span>↗</span></button></div><p class="modal-privacy">Saved privately in this browser. No bank connection.</p></form></dialog>
+
+  <dialog id="settings-dialog" class="modal"><form id="settings-form" method="dialog"><div class="modal-head"><div><span class="section-kicker">YOUR PLAN</span><h2>Monthly budget</h2></div><button class="modal-close" type="button" data-close aria-label="Close">×</button></div><p class="modal-intro">Choose a monthly spending target that helps you keep the whole picture in view.</p><label class="field-label" for="budget-input">Budget amount</label><div class="amount-input budget-amount-input"><span>₦</span><input id="budget-input" type="number" min="1" max="2000000000" step="1000" required inputmode="numeric"></div><div class="modal-actions"><button id="reset-sample" class="button button-quiet reset-sample" type="button">Restore demo data</button><button class="button button-primary" type="submit">Save budget <span>↗</span></button></div><p class="modal-privacy">This is a personal tracking tool, not financial advice.</p></form></dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

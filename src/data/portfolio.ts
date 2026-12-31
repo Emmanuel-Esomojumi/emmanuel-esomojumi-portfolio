@@ -148,6 +148,20 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: "smallchange",
+    title: "SmallChange",
+    category: "Web Development",
+    stage: "Live demo",
+    featured: true,
+    description:
+      "A private, browser-based spending tracker for everyday purchases. SmallChange brings a monthly naira budget, category totals, weekly spending, and export into one clear dashboard.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "CSV Export"],
+    liveUrl:
+      "https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/smallchange/",
+    repoUrl: "https://github.com/Emmanuel-Esomojumi/smallchange",
+    context: "Independent Build",
+  },
+  {
     id: "stillroom",
     title: "Stillroom — Focus Garden",
     category: "Web Development",

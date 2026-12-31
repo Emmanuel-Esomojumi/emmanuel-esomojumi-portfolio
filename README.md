@@ -57,6 +57,7 @@ The existing colour scheme is retained. The goal is to make the portfolio feel i
 
 | Project | Overview | Status | Live demo / source |
 |---|---|---|---|
+| SmallChange | Private browser-based naira spending tracker with a monthly budget, category totals, weekly view, and CSV export. | Live demo | [Open SmallChange](https://emmanuel-esomujumi.github.io/emmanuel-esomojumi-portfolio/smallchange/) · [GitHub repository](https://github.com/Emmanuel-Esomojumi/smallchange) |
 | Stillroom — Focus Garden | Browser focus timer that grows a saved garden as sessions are completed. | Live demo | [Open Stillroom](https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/focus-garden/) · [GitHub repository](https://github.com/Emmanuel-Esomojumi/stillroom) |
 | iPay Naija | Mobile-first Nigerian digital product exploring accessible everyday payment and utility experiences. Formerly called Everyday AI; the existing source repository retains its historical name. | In development | [GitHub repository](https://github.com/Emmanuel-Esomojumi/everyday-ai) |
 | Automotive Web Application | Responsive dealership website and enquiry platform designed around vehicle discovery, vehicle enquiries, and service appointment requests. Backend integration and launch verification remain in progress. It is an independent build awaiting client review, not an approved client delivery. | In progress | Not publicly linked |

@@ -13,6 +13,28 @@ export interface CaseStudy {
 
 export const CASE_STUDIES: CaseStudy[] = [
   {
+    slug: "smallchange",
+    eyebrow: "Independent product · Live demo",
+    summary:
+      "A browser-based naira spending tracker that makes monthly budgets and everyday expenses easier to understand.",
+    role: "Independent product design and development",
+    overview:
+      "Small purchases can be difficult to understand when they are scattered across receipts and notes. SmallChange brings manual expense logging, a monthly budget, category totals, and a seven-day view into one responsive dashboard. Its first visit includes sample entries so the experience is clear before a user adds their own.",
+    highlights: [
+      "Set a monthly spending target and see the remaining amount at a glance.",
+      "Review spending by category and across the last seven days.",
+      "Search and filter this month’s entries, remove an expense, or export records to CSV.",
+      "Use a responsive dashboard designed for desktop and mobile screens.",
+    ],
+    currentNotes: [
+      "The app stores entries in browser local storage on the current device.",
+      "It has no bank connection, account login, or cloud sync.",
+      "Sample entries are included for demonstration and can be restored from the budget dialog.",
+      "SmallChange is a personal tracking tool, not financial advice.",
+    ],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "CSV Export"],
+  },
+  {
     slug: "ipay-naija",
     eyebrow: "Independent product · In development",
     summary:
