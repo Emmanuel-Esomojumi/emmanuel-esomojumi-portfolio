@@ -129,7 +129,7 @@ export function ProjectArtwork({ projectId, compact = false }: ProjectArtworkPro
   if (projectId === "smallchange") {
     const smallchangeHeightClass = compact ? "h-36 sm:h-40" : "h-48 sm:h-52";
     return (
-      <div aria-hidden="true" className={`relative flex ${smallchangeHeightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_68%_25%,rgba(163,190,126,.22),transparent_55%),linear-gradient(135deg,#0b1722,#10231f)]`}>
+      <div aria-hidden="true" className={`relative flex ${smallchangeHeightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_68%_25%,rgba(214,232,114,.22),transparent_55%),linear-gradient(135deg,#111c35,#344c94)]`}>
         <div className="absolute -right-12 -top-16 h-48 w-48 rounded-full border border-lime-100/10" />
         <div className="absolute -right-5 -top-9 h-32 w-32 rounded-full border border-lime-100/10" />
         <div className="relative w-[78%] max-w-md rounded-xl border border-white/80 bg-[#f7f7ef] p-3.5 shadow-2xl shadow-black/30 sm:p-4">
@@ -142,10 +142,10 @@ export function ProjectArtwork({ projectId, compact = false }: ProjectArtworkPro
             <span className="mb-1 rounded-md bg-[#e8f0e5] px-2 py-1 text-[6px] font-medium text-[#688469]">this month</span>
           </div>
           <div className="mt-2 flex items-center justify-between text-[6px] text-[#879187]"><span>Budget used</span><span className="font-mono text-[#52775c]">46.5%</span></div>
-          <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-[#e5eadf]"><div className="h-full w-[47%] rounded-full bg-[#7c9e70]" /></div>
+          <div className="mt-1 h-1.5 overflow-hidden rounded-full bg-[#e2e5ee]"><div className="h-full w-[47%] rounded-full bg-[#d6e872]" /></div>
           <div className="mt-3 grid grid-cols-[1fr_auto] items-end gap-4">
             <div className="grid grid-cols-7 items-end gap-1.5">
-              {[32, 53, 38, 75, 48, 63, 44].map((height, index) => <span key={index} className={`rounded-t-sm ${index === 5 ? "bg-[#789a70]" : "bg-[#c7d8be]"}`} style={{ height: `${height * .35}px` }} />)}
+              {[32, 53, 38, 75, 48, 63, 44].map((height, index) => <span key={index} className={`rounded-t-sm ${index === 5 ? "bg-[#617de0]" : "bg-[#c9d2f0]"}`} style={{ height: `${height * .35}px` }} />)}
             </div>
             <div className="rounded-lg border border-[#e7ebe2] bg-white px-2 py-1.5"><span className="block text-[5px] tracking-wide text-[#9aa397]">THIS WEEK</span><b className="mt-1 block font-mono text-[8px] text-[#385b43]">₦18,200</b></div>
           </div>

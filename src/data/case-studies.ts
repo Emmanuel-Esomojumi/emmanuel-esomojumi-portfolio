@@ -80,15 +80,16 @@ export const CASE_STUDIES: CaseStudy[] = [
     slug: "smallchange",
     eyebrow: "Independent product · Live demo",
     summary:
-      "A browser-based naira spending tracker that makes monthly budgets and everyday expenses easier to understand.",
+      "A four-view personal money map for keeping a monthly naira plan, everyday spending ledger, patterns, and backups together.",
     role: "Independent product design and development",
     overview:
-      "Small purchases can be difficult to understand when they are scattered across receipts and notes. SmallChange brings manual expense logging, a monthly budget, category totals, and a seven-day view into one responsive dashboard. Its first visit includes sample entries so the experience is clear before a user adds their own.",
+      "Small purchases can be difficult to understand when they are scattered across receipts and notes. SmallChange brings a monthly plan, editable ledger, category and weekly patterns, and a personal data page into one responsive app. People can browse earlier months, export a CSV, and back up or restore their local ledger. Its first visit includes sample entries so the experience is clear before someone adds their own.",
     highlights: [
       "Set a monthly spending target and see the remaining amount at a glance.",
       "Review spending by category and across the last seven days.",
-      "Search and filter this month’s entries, remove an expense, or export records to CSV.",
-      "Use a responsive dashboard designed for desktop and mobile screens.",
+      "Browse earlier months, search and filter entries, edit or remove a record, and export the selected month to CSV.",
+      "Back up and restore the local ledger as JSON, or clear it from the browser.",
+      "Use four responsive views with readable desktop and mobile navigation.",
     ],
     currentNotes: [
       "The app stores entries in browser local storage on the current device.",
@@ -96,7 +97,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Sample entries are included for demonstration and can be restored from the budget dialog.",
       "SmallChange is a personal tracking tool, not financial advice.",
     ],
-    technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "CSV Export"],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "CSV + JSON Export"],
   },
   {
     slug: "ipay-naija",
