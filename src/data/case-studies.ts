@@ -13,6 +13,28 @@ export interface CaseStudy {
 
 export const CASE_STUDIES: CaseStudy[] = [
   {
+    slug: "shelfwise",
+    eyebrow: "Independent product · Live demo",
+    summary:
+      "A responsive pantry and shopping-list app that helps people keep track of food at home and make use of it in time.",
+    role: "Independent product design and development",
+    overview:
+      "Pantry items can be easy to forget when they are out of sight, while a separate shopping note makes it easy to buy a duplicate. Shelfwise keeps a small inventory, best-before reminders, and the next shopping list together in one calm interface. The demo is populated with sample items so its main workflows are visible straight away.",
+    highlights: [
+      "See pantry items and their best-before dates in one searchable view.",
+      "Bring items due soon into a short priority strip.",
+      "Sort the pantry by date, name, or when items were added.",
+      "Keep a checklist for the next shop and mark items as used when they are gone.",
+    ],
+    currentNotes: [
+      "Pantry and shopping-list data is stored in browser local storage on this device.",
+      "The app does not sync across devices or send food reminders outside the browser.",
+      "Best-before dates are gentle planning reminders, not food-safety advice.",
+      "Sample entries are included to make the demo easy to explore.",
+    ],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "Responsive Design"],
+  },
+  {
     slug: "smallchange",
     eyebrow: "Independent product · Live demo",
     summary:

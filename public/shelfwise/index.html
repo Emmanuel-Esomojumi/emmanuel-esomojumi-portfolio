@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f3eb">
+  <meta name="description" content="Shelfwise helps you see what is in your pantry, use food in time, and keep a simple shopping list.">
+  <title>Shelfwise — make good use of what you have</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar"><a class="brand" href="#home"><span class="brand-symbol">s<span>·</span></span><span>Shelfwise<small>YOUR PANTRY, IN GOOD ORDER</small></span></a><nav class="top-nav" aria-label="Page sections"><a class="active" href="#pantry">Pantry</a><a href="#shopping">Shopping list <span id="nav-list-count">0</span></a></nav><div class="top-actions"><span class="local-label"><i></i> Just on this device</span><button id="add-item-top" class="add-button"><span>＋</span> Add an item</button></div><button id="mobile-add" class="mobile-add" aria-label="Add pantry item">＋</button></header>
+
+    <section id="home" class="hero"><div class="hero-copy"><p class="eyebrow"><i></i> A MORE THOUGHTFUL PANTRY</p><h1>Use what you have.<br><em>Waste a little less.</em></h1><p class="hero-note">A calm place to keep track of the good things already at home.</p></div><div class="hero-art" aria-hidden="true"><div class="sun-wash"></div><div class="hero-leaf leaf-a">✳</div><div class="hero-leaf leaf-b">✦</div><div class="hero-jar"><div class="jar-lid"></div><div class="jar-glass"><span class="grain g1"></span><span class="grain g2"></span><span class="grain g3"></span><span class="grain g4"></span><span class="grain g5"></span><span class="jar-label">GOOD<br>THINGS</span></div></div><div class="hero-herb"><i></i><i></i><i></i><i></i><i></i><b></b></div><div class="hero-caption">A LITTLE ORDER, A LITTLE EASIER</div></div></section>
+
+    <section class="stats" aria-label="Pantry summary"><article class="stat-card"><span class="stat-icon pantry-icon">⌂</span><div><span class="stat-label">IN YOUR PANTRY</span><b id="item-count">0</b><small>things to make good use of</small></div><span class="stat-decoration">01</span></article><article class="stat-card"><span class="stat-icon soon-icon">◷</span><div><span class="stat-label">COMING UP SOON</span><b id="soon-count">0</b><small>best used in the next 3 days</small></div><span class="stat-decoration">02</span></article><article class="stat-card"><span class="stat-icon list-icon">☷</span><div><span class="stat-label">ON YOUR LIST</span><b id="list-count">0</b><small>little things to pick up</small></div><span class="stat-decoration">03</span></article></section>
+
+    <section class="use-next"><div class="use-next-title"><div><p class="eyebrow"><i></i> A GENTLE NUDGE</p><h2>Use these next</h2></div><p class="section-aside">A quick look at what’s ready first.</p></div><div id="soon-list" class="soon-list"></div><div id="soon-empty" class="soon-empty" hidden><span>✳</span><b>Nothing urgent in the pantry.</b><small>We’ll keep an eye on the dates as you add items.</small></div></section>
+
+    <div class="content-grid">
+      <section id="pantry" class="pantry-section"><div class="section-heading"><div><p class="eyebrow"><i></i> WHAT’S AT HOME</p><h2>Your pantry shelf</h2></div><button id="add-item-main" class="link-action">Add an item <span>↗</span></button></div><div class="pantry-toolbar"><label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m16 16 4 4"/></svg><input id="search" type="search" placeholder="Find an item" aria-label="Search pantry items"></label><div class="filters" role="group" aria-label="Filter pantry items"><button class="filter active" data-filter="All">Everything <span id="all-filter-count">0</span></button><button class="filter" data-filter="Produce">Produce</button><button class="filter" data-filter="Dairy">Dairy</button><button class="filter" data-filter="Pantry">Pantry</button></div><select id="sort" aria-label="Sort pantry items"><option value="soonest">Use soonest</option><option value="name">Name A to Z</option><option value="newest">Recently added</option></select></div><div id="pantry-grid" class="pantry-grid"></div><div id="pantry-empty" class="pantry-empty" hidden><span>⌕</span><b>No pantry items found.</b><small>Try another filter or add something to your shelf.</small></div></section>
+
+      <aside id="shopping" class="shopping-card"><div class="shopping-head"><div><p class="eyebrow"><i></i> FOR YOUR NEXT SHOP</p><h2>A little list</h2></div><span class="list-mark">✳</span></div><p class="shopping-sub">Keep the next few things close.</p><form id="shopping-form" class="shopping-form"><label class="sr-only" for="shopping-input">Add something to the list</label><input id="shopping-input" maxlength="60" placeholder="Add something…" autocomplete="off" required><button aria-label="Add to shopping list">+</button></form><div id="shopping-items" class="shopping-items"></div><div id="shopping-empty" class="shopping-empty" hidden><span>✎</span><small>Your list is clear for now.</small></div><div class="shopping-foot"><span><i></i> A small list makes a lighter shop.</span><button id="clear-completed" type="button" hidden>Clear done</button></div></aside>
+    </div>
+
+    <footer><span>SHELFWISE <i>·</i> MAKE GOOD USE OF WHAT YOU HAVE</span><span>Kept private on this device.</span></footer>
+  </main>
+
+  <dialog id="item-dialog" class="modal"><form id="item-form" method="dialog"><div class="modal-heading"><div><p class="eyebrow"><i></i> ADD TO YOUR SHELF</p><h2>A pantry item</h2></div><button type="button" class="close-button" data-close aria-label="Close">×</button></div><label for="item-name">What is it?</label><input id="item-name" name="name" class="field" maxlength="60" placeholder="e.g. Ripe tomatoes" required autocomplete="off"><div class="form-row"><div><label for="item-quantity">How much?</label><input id="item-quantity" name="quantity" class="field" maxlength="28" placeholder="e.g. 4 pieces" required></div><div><label for="item-category">Category</label><select id="item-category" name="category" class="field"><option>Produce</option><option>Dairy</option><option>Bakery</option><option>Pantry</option><option>Other</option></select></div></div><label for="item-expiry">Best before</label><input id="item-expiry" name="expiry" type="date" class="field" required><div class="modal-actions"><button class="button secondary" type="button" data-close>Cancel</button><button class="button primary" type="submit">Add to pantry <span>↗</span></button></div><p class="privacy-note">Dates are gentle reminders, not food-safety advice.</p></form></dialog>
+  <div id="toast" role="status" aria-live="polite" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

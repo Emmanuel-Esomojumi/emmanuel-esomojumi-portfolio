@@ -4,7 +4,7 @@ import { PROJECTS } from "@/data/portfolio";
 import { ProjectArtwork } from "./ProjectArtwork";
 import { SectionHeading } from "./SectionHeading";
 
-const FEATURED_IDS = ["smallchange", "ipay-naija", "tetris", "automotive-platform"];
+const FEATURED_IDS = ["smallchange", "shelfwise", "ipay-naija", "tetris", "automotive-platform"];
 
 function stageClass(stage: string) {
   if (stage === "Live demo") return "border-teal-400/25 bg-teal-400/10 text-teal-300";

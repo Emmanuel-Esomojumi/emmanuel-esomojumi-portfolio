@@ -148,6 +148,20 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: "shelfwise",
+    title: "Shelfwise",
+    category: "Web Development",
+    stage: "Live demo",
+    featured: true,
+    description:
+      "A calm pantry organizer for keeping track of what is at home, what is best used soon, and what belongs on the next shopping list.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "Responsive Design"],
+    liveUrl:
+      "https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/shelfwise/",
+    repoUrl: "https://github.com/Emmanuel-Esomojumi/shelfwise",
+    context: "Independent Build",
+  },
+  {
     id: "smallchange",
     title: "SmallChange",
     category: "Web Development",

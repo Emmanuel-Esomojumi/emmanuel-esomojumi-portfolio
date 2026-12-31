@@ -70,6 +70,24 @@ export function ProjectArtwork({ projectId, compact = false }: ProjectArtworkPro
     );
   }
 
+  if (projectId === "shelfwise") {
+    const shelfwiseHeightClass = compact ? "h-36 sm:h-40" : "h-48 sm:h-52";
+    return (
+      <div aria-hidden="true" className={`relative flex ${shelfwiseHeightClass} items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_70%_30%,rgba(212,170,105,.2),transparent_55%),linear-gradient(135deg,#1b2520,#273426)]`}>
+        <div className="absolute -left-16 -top-20 h-52 w-52 rounded-full border border-amber-100/10" />
+        <div className="relative w-[78%] max-w-md rounded-lg border border-[#e5dfcb] bg-[#f6f3e9] p-3.5 shadow-2xl shadow-black/30 sm:p-4">
+          <div className="flex items-center justify-between"><div className="flex items-center gap-1.5"><span className="grid h-5 w-5 place-items-center rounded-full bg-[#e3e8d6] font-serif text-[12px] text-[#68805d]">s</span><span className="font-serif text-[10px] text-[#465a42]">Shelfwise</span></div><span className="font-mono text-[6px] tracking-[.12em] text-[#929385]">YOUR PANTRY</span></div>
+          <div className="mt-3 flex items-end justify-between border-b border-[#e1dece] pb-2"><div><span className="block text-[6px] font-semibold tracking-[.12em] text-[#929385]">USE THESE NEXT</span><strong className="mt-1 block font-serif text-xl font-medium text-[#415640] sm:text-2xl">3 little things</strong></div><span className="mb-1 rounded-full bg-[#f3e8d9] px-2 py-1 text-[6px] text-[#a36f52]">soon</span></div>
+          <div className="mt-2 grid grid-cols-3 gap-1.5">
+            {[["✿", "Spinach", "today", "#e8eddf", "#6b835d"], ["◒", "Avocado", "tomorrow", "#edf0df", "#788152"], ["◒", "Fresh milk", "2 days", "#e7edef", "#68838a"]].map(([icon, name, date, bg, color]) => <div key={name} className="flex items-center gap-1 rounded border border-[#e6e3d7] bg-white/80 px-1.5 py-1.5"><span className="grid h-5 w-5 place-items-center rounded-full text-[9px]" style={{ background: bg, color }}>{icon}</span><span className="min-w-0"><b className="block truncate font-serif text-[7px] font-medium text-[#51624c]">{name}</b><small className="mt-0.5 block text-[5px] text-[#a09d8e]">{date}</small></span></div>)}
+          </div>
+          <div className="mt-2 flex items-center justify-between rounded bg-[#e9ebde] px-2 py-1.5"><span className="text-[6px] text-[#718066]">On your next shop</span><span className="font-mono text-[6px] text-[#63765c]">Oats · Lemons · Oil</span></div>
+        </div>
+        <span className="absolute bottom-3 right-4 font-mono text-[8px] uppercase tracking-[.22em] text-amber-100/70 sm:bottom-4 sm:right-5 sm:text-[10px]">Home & pantry / 05</span>
+      </div>
+    );
+  }
+
   if (projectId === "smallchange") {
     const smallchangeHeightClass = compact ? "h-36 sm:h-40" : "h-48 sm:h-52";
     return (
