@@ -148,6 +148,20 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const PROJECTS: ProjectItem[] = [
   {
+    id: "stillroom",
+    title: "Stillroom — Focus Garden",
+    category: "Web Development",
+    stage: "Live demo",
+    featured: true,
+    description:
+      "A calm browser-based focus timer that grows a small garden as you complete sessions. Includes adjustable timers, pause and reset controls, local progress, and an optional completion chime.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "Local Storage", "Web Audio API"],
+    liveUrl:
+      "https://emmanuel-esomojumi.github.io/emmanuel-esomojumi-portfolio/focus-garden/",
+    repoUrl: "https://github.com/Emmanuel-Esomojumi/stillroom",
+    context: "Independent Build",
+  },
+  {
     id: "ipay-naija",
     title: "iPay Naija",
     category: "Web Development",
