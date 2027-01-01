@@ -253,7 +253,7 @@ export function Contact() {
                   className="flex items-start gap-2 text-sm text-rose-400"
                 >
                   <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" />
-                  Your message couldn't be sent. Please try again or contact me
+                  Your message could not be sent. Please try again or contact me
                   directly on WhatsApp.
                 </p>
               )}
